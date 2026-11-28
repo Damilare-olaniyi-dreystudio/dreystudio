@@ -306,20 +306,19 @@ body.nx-page {
 .ncs-showcase-heading { max-width: 800px; margin: 0 auto 38px; }
 .ncs-screen-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.25fr) minmax(280px, .75fr);
-  grid-template-rows: repeat(2, minmax(0, 1fr));
-  grid-template-areas: "projects note" "projects process";
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: auto;
   gap: 20px;
 }
 .ncs-screen { min-width: 0; margin: 0; padding: 9px; border: 1px solid var(--ncs-line); border-radius: 22px; background: #fff; box-shadow: 0 16px 42px rgb(35 22 54 / 6%); }
-.ncs-screen--wide { grid-area: projects; }
-.ncs-screen:nth-child(2) { grid-area: process; }
 .ncs-screen button { border-radius: 15px; }
 .ncs-screen img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: center top; }
 .ncs-screen--wide img { height: 100%; min-height: 440px; aspect-ratio: auto; }
 .ncs-screen .ncs-shot-caption { min-height: 42px; }
+.ncs-screen-grid > .ncs-screen { grid-area: auto; }
 .ncs-showcase-note {
-  grid-area: note;
+  grid-area: auto;
+  grid-column: 1 / -1;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -333,10 +332,11 @@ body.nx-page {
 .ncs-showcase-note a { margin-top: 22px; color: var(--ncs-purple); font-size: 13px; font-weight: 750; text-decoration-thickness: 1px; text-underline-offset: 4px; }
 .ncs-showcase-note a:hover { color: var(--ncs-purple-dark); }
 .ncs-screen-grid--single {
+  grid-template-columns: minmax(0, 1fr);
   grid-template-rows: auto;
-  grid-template-areas: "projects note";
   align-items: stretch;
 }
+.ncs-screen-grid--single > .ncs-showcase-note { grid-column: auto; }
 .ncs-screen-grid--single .ncs-screen--wide img {
   height: auto;
   min-height: 0;
@@ -388,7 +388,7 @@ body.nx-page {
   .ncs-main { width: calc(100% - 32px); padding-top: 88px; }
   .ncs-crumbs { margin-bottom: 22px; font-size: 11px; }
   .ncs-hero { padding: 32px 18px 56px; }
-  .ncs-hero h1 { font-size: clamp(2.45rem, 11.5vw, 4rem); letter-spacing: -.06em; }
+  .ncs-hero h1 { font-size: clamp(2.2rem, 9vw, 3.2rem); letter-spacing: -.055em; }
   .ncs-lede { margin-top: 17px; font-size: 16px; }
   .ncs-actions { align-items: stretch; flex-direction: column; width: min(100%, 390px); margin-right: auto; margin-left: auto; }
   .ncs-button { width: 100%; }
@@ -413,8 +413,8 @@ body.nx-page {
   .ncs-build-item { grid-template-columns: 38px minmax(0, 1fr); gap: 12px; padding: 19px 0; }
   .ncs-build-item h3 { font-size: 16px; }
   .ncs-build-item p { font-size: 13px; }
-  .ncs-screen-grid { grid-template-columns: 1fr; grid-template-rows: auto; grid-template-areas: "projects" "note" "process"; gap: 14px; }
-  .ncs-screen-grid--single { grid-template-rows: auto; grid-template-areas: "projects" "note"; }
+  .ncs-screen-grid { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto; gap: 14px; }
+  .ncs-screen-grid--single { grid-template-rows: auto; }
   .ncs-screen--wide img { min-height: 0; aspect-ratio: 4 / 3; }
   .ncs-screen img { aspect-ratio: 4 / 3; }
   .ncs-showcase-note { min-height: 0; padding: 24px 20px; }
@@ -424,4 +424,27 @@ body.nx-page {
   html { scroll-behavior: auto; }
   .ncs-button { transition: none; }
   .ncs-button:hover { transform: none; }
+}
+
+/* Every case-study gallery uses the same four live-site screenshots. */
+.ncs-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+.ncs-gallery-grid > .ncs-gallery-item {
+  min-width: 0;
+  grid-area: auto;
+  grid-column: auto;
+  grid-row: auto;
+}
+.ncs-gallery-grid .ncs-project-shot {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: center top;
+}
+@media (max-width: 700px) {
+  .ncs-gallery-grid { grid-template-columns: minmax(0, 1fr); gap: 14px; }
 }

@@ -119,6 +119,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://dreystudio.ng/work/cavell-suites/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://dreystudio.ng/work/ewa-fashion/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

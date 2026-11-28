@@ -1,6 +1,8 @@
 ## Persistent UI and content rules (25 November 2026)
 
 - Use clear, direct headings visitors understand on first read. Avoid jargon, technical phrasing and long or ambiguous section titles.
+- Case-study hero headlines must be short, specific to the client’s business and distinct across projects. State the business problem solved or value delivered; avoid generic “X, Made Clear” or “X, Easier to…” patterns, formulaic “How we built…” titles and generic “website built for…” headlines. Name Drey Studio when it makes the result clearer. Keep outcome sections focused on business value such as discoverability, enquiries, booking/revenue opportunity and customer confidence, separate from a list of site features. Never invent performance figures or claim measured results without evidence. Keep mobile hero H1s concise enough to fit in two or three lines.
+- Case-study business-outcome headings should be specific to the client and the problem or value the website addresses. Use clear, confident language, vary the phrasing between projects and avoid generic or jargon-heavy titles.
 - Use consistent pill-shaped CTA buttons; never put an arrow before any button label.
 - On mobile, Services and Legal navigation dropdowns use the same accessible accordion treatment, with links stacked vertically.
 - Do not add disclaimers unless the user asks for them.
@@ -8,8 +10,15 @@
 - Keep supplied client reviews unchanged. For trust, link to a real public profile/source and do not imply a review came from a platform unless verified there.
 - Treat the Ibadan page as the user's approved reference design for future location-page rebuilds. Do not start rebuilding other existing location pages until the user explicitly asks to proceed. Once authorized, adapt Ibadan's layout system while writing original copy, city-specific sections and locally relevant FAQs; do not copy Ibadan wording wholesale.
 - Every location-page FAQ must answer real questions for that specific city, use the shared homepage accordion interaction and visual style, and link to relevant existing service, pricing, case-study or contact pages where helpful. Keep FAQ structured data aligned with the visible questions and answers.
+- On location pages, use direct section headings without a small changing eyebrow or label above every heading; keep the heading and its explanatory paragraph together.
 - Location pages should link to other location pages that already exist and describe Drey Studio as working with those businesses, without implying a physical office in each city. Do not build additional location pages unless asked.
 - When a location page includes client feedback, name the location in its review section heading while preserving the review wording. Keep the canonical shared homepage ending on enrolled pages.
+- Curate the case-study cards inside each location page separately; do not repeat a full set across locations. Treat these local selections separately from the canonical shared ending, which remains unchanged.
+
+
+### 28 November 2026 — Case-study hero headlines rewritten
+
+Rewrote all nine visible case-study H1s to follow the reference portfolio’s outcome-led framing: name the website or client and make its business purpose clear. Vary the sentence structure across projects; do not repeat a single “How we built…” formula. Use capabilities and intended outcomes supported by the project, and never invent measured results. Kept each CreativeWork schema headline aligned with its visible H1. No hero or gallery image assets were changed during this headline correction.
 
 
 ### 27 November 2026 — Homepage Open Graph image updated
@@ -565,11 +574,11 @@ Rewrote the standard, Open Graph and Twitter descriptions page by page as accura
 - **terms-of-service.html** — Review Drey Studio's terms for using our website, submitting blog comments and enquiring about web design and development services.
 - **website-developer-abeokuta.html** — Looking for a website designer in Abeokuta? Drey Studio builds mobile-friendly, search-ready business websites for companies and professionals in Ogun State.
 - **website-developer-abuja.html** — Need a website developer in Abuja? Drey Studio designs responsive business websites for companies, public-facing services and growing brands across Nigeria's capital.
-- **website-developer-benin-city.html** — Find website design and development in Benin City with Drey Studio. Build a credible, mobile-friendly website for your business, services or online store.
+- **website-developer-benin-city.html** — Need a website developer or designer in Benin City? Drey Studio builds business, e-commerce and custom websites for companies across Edo State.
 - **website-developer-enugu.html** — Need a website designer in Enugu? Drey Studio builds responsive, search-ready websites for startups, companies and organisations across Enugu State.
 - **website-developer-ibadan.html** — Looking for a website developer in Ibadan? Drey Studio builds business, e-commerce and custom websites for companies across Ibadan and Oyo State.
 - **website-developer-lagos.html** — Need web design in Lagos? Drey Studio creates responsive business and e-commerce websites for startups, professional services and growing Lagos brands.
-- **website-developer-nigeria.html** — Find website design and development in Nigeria with Drey Studio. Build a clear, responsive business or e-commerce website that helps customers discover and contact you.
+- **website-developer-nigeria.html** — Need a website developer or designer in Nigeria? Drey Studio builds business, e-commerce and custom websites for companies across the country.
 - **website-developer-port-harcourt.html** — Need web design in Port Harcourt? Drey Studio builds websites for energy, logistics, construction and professional services businesses across Rivers State.
 - **work.html** — Explore Drey Studio website case studies for business, e-commerce and digital projects. See how each design supports clearer customer journeys and enquiries.
 - **work/Nexus-Construction.html** — See how Drey Studio's Nexus Construction website presents building services and completed work, helping prospective clients assess the firm and enquire about projects.
@@ -580,3 +589,46 @@ Rewrote the standard, Open Graph and Twitter descriptions page by page as accura
 - **work/skincare-website.html** — Explore the AURA skincare e-commerce website by Drey Studio. See clear product pages that support product discovery and make online shopping easier.
 - **work/trackpoint.html** — Explore TrackPoint, a delivery booking and shipment tracking platform built by Drey Studio. Review logistics tools for pricing, dispatch and shipment visibility.
 - **work/vanguard-logistics.html** — View Drey Studio's Vanguard Logistics website case study for transport and supply-chain services. See clear service pages that guide prospective clients to enquire.
+### 27 November 2026 — Lagos location page rebuilt from the Ibadan reference
+
+Rebuilt `website-developer-lagos.html` with the approved Ibadan location-page structure and light visual system, including the centered hero, service cards, marquee, local business value panel, case studies, client feedback, nine-step process, SEO section, pricing link, other-city links, Lagos-specific FAQ and canonical shared ending. Wrote city-focused copy for Lagos businesses, including relevant service-area references, while making clear Drey Studio is based in Ibadan and works with Lagos businesses remotely. Removed the small eyebrow labels before section headings. Updated page metadata and structured data for Lagos, kept the real Ibadan business address, and aligned visible FAQs with FAQPage JSON-LD. No other location page was changed.
+### 27 November 2026 — Port Harcourt location page rebuilt from the approved reference
+
+Rebuilt `website-developer-port-harcourt.html` using the light location-page layout established by Ibadan and refined for Lagos. The page includes Port Harcourt and Rivers State service copy, relevant energy/logistics/construction examples, the nine-step process, local FAQ questions and matching FAQPage structured data. It keeps Drey Studio’s Ibadan office information accurate, uses remote-service wording for Rivers State, omits repeated section eyebrow labels and injects the canonical shared ending. No other location page was changed.
+### 27 November 2026 — Location case-study selections differentiated
+
+Curated the location-page case-study sections so their featured projects are distinct across the pages: Ibadan shows Nexus Construction, IDERA Estate and AURA Skincare; Lagos shows TrackPoint Logistics, Ewa Fashion and Vanguard Logistics; Port Harcourt shows Lumina Estates, Itan Kitchen and TrackPoint Logistics. TrackPoint also appears on Lagos because its delivery booking and tracking example fits both locations. Each location keeps its own distinct selection; the canonical shared ending is separate. All cards link to their existing case studies and use existing local portfolio images. The canonical shared ending was not changed.
+### 27 November 2026 — Abuja location page rebuilt from the approved reference
+
+Rebuilt `website-developer-abuja.html` using the Ibadan/Lagos light location-page system. Added FCT-focused copy for firms, consultants and organisations, a distinct selection of Nexus Construction, Lumina Estates and Vanguard Logistics, ten Abuja-specific FAQs with matching FAQPage JSON-LD, and the canonical shared ending. The page states that Drey Studio is based in Ibadan and serves Abuja remotely. Kept all section headings direct without eyebrow labels. No other location page was changed.
+
+
+### 28 November 2026 — Enugu location page rebuilt from the approved reference
+
+Rebuilt `website-developer-enugu.html` from the established Ibadan location-page system and the refined Abuja implementation. Added Enugu-specific service copy, local SEO metadata and geo fields, Enugu State service-area structured data, the standard nine-step process and a left-to-right marquee. Featured a distinct set of existing case studies: Ewa Fashion, Ìtàn Kitchen and IDERA Estate. Added ten Enugu-specific FAQs with matching FAQPage JSON-LD and homepage accordion behavior, linked the other existing location pages, and retained the canonical shared ending/footer. Drey Studio’s physical address remains correctly listed in Ibadan, with remote service across Enugu State. No other location page was changed; no school or hotel case study was invented.
+
+
+### 28 November 2026 — Abeokuta location page rebuilt from the approved reference
+
+Rebuilt `website-developer-abeokuta.html` with the approved light location-page system and the complete page structure: centered hero, six service cards, marquee, local business panel, selected projects, client feedback, nine-step process, SEO section, pricing, other-city links, ten Abeokuta/Ogun-specific FAQs and canonical shared ending/footer. Featured Nexus Construction, AURA Skincare and TrackPoint Logistics, making the full set distinct from the other location pages. Updated page metadata and service-area schema for Abeokuta and Ogun State; Drey Studio’s real office address remains in Ibadan, with remote service across Ogun State. FAQPage JSON-LD matches the visible accordion. No other location page was changed and no school or hotel case study was added.
+
+
+### 28 November 2026 — Benin City location page rebuilt from the approved reference
+
+Rebuilt `website-developer-benin-city.html` with the approved light location-page system and complete page structure: centered hero, six service cards, left-to-right marquee, local business panel, selected projects, client feedback, nine-step process, SEO section, pricing, other-city links, ten Benin City/Edo-specific FAQs and canonical shared ending/footer. Featured Vanguard Logistics, IDERA Estate and Ìtàn Kitchen, keeping the full project set distinct from the other location pages. Updated metadata and service-area schema for Benin City and Edo State; Drey Studio’s office address remains in Ibadan, and the page describes remote service across Edo State. FAQPage JSON-LD matches the visible accordion. No other location page was changed and no school or hotel case study was added.
+
+### 28 November 2026 — Nigeria-wide location page rebuilt from the approved reference
+
+Rebuilt website-developer-nigeria.html using the approved light location-page system: centered hero, six service cards, marquee, nationwide business-value panel, selected case studies, client feedback, nine-step process, SEO section, pricing, city-page links, ten Nigeria-specific FAQs and the canonical shared ending/footer. The hero paragraph begins with the user-provided wording, “Drey Studio is one of Nigeria’s leading web design and development studios,” and explains nationwide remote service from the Ibadan base. Featured Ewa Fashion, Lumina Estates and Nexus Construction. Updated metadata and structured data for Nigeria, kept the real Ibadan address, and matched FAQPage JSON-LD with the visible accordion. No school or hotel case study was invented; no other page was changed.
+
+
+### 28 November 2026 — Cavell Suites hotel case study added
+
+Added `work/cavell-suites.html` as a real hotel website case study, following the approved Nexus-style light layout and canonical shared ending. The case study uses the supplied framed homepage image and locally optimized visuals observed on the live Cavell Suites website. Copy focuses on the Ikoyi location, room comparison, dining and guest experiences, search discovery and direct enquiries. It describes the benefits the website is designed to support and does not claim unverified increases in visibility, enquiries or bookings. Added the case study to `work.html`, `_redirects` and `sitemap.xml`; no live client-site link is shown on the case study.
+
+### 28 November 2026 — Case-study headlines and Cavell business-value section refined
+
+Changed the Cavell Suites and Nexus Construction hero headlines to concise, distinct client outcomes and sharpened the supporting copy to state Drey Studio's role. Rebuilt Cavell's four-image gallery as an even two-column desktop grid that stacks on mobile. Reworked the closing case-study section around business value for Cavell: discoverability, direct guest enquiries, booking/revenue opportunity and guest confidence. Updated Nexus's social preview image and metadata to remove the previous headline from the card. Future case studies should use varied, outcome-focused headlines and separate business outcomes from site-feature lists without inventing measured results.
+
+### 28 November 2026 — Case-study galleries standardized
+Every case-study page uses the exact same gallery layout: four equal screenshot cards in a two-column desktop grid, stacked in one column on mobile. Gallery images must be direct screenshots of the actual client website captured from its live URL, never device mockups or framed artwork. Scroll through pages to trigger lazy-loaded media and wait until the images in the selected view have finished loading before capture. This rule applies to gallery screenshots only; keep the separately chosen case-study hero image untouched. Keep each project’s screenshots and captions specific to its own website. Known screenshot sources: Cavell Suites — https://cavell-suite.vercel.app/; Nexus Construction — https://mx4uwod2dkq72.kimi.page/; TrackPoint Logistics — https://trackpoint-beta.vercel.app/; Ẹ̀WÀ Fashion — https://ewa-fashion.vercel.app/; IDERA Estate — https://idera-estate.pxxl.click/; Ìtàn Kitchen — https://itan-kitchen.vercel.app/; Lumina Estates — https://lumnarealestate.netlify.app/; AURA Skincare — https://virelleskin.netlify.app/; Vanguard Logistics — https://vanguardlog-rtg4wwj2.manus.space/. These source URLs are for capturing/review only; do not add live-site links to case-study pages. Keep the shared case-study ending identical across pages, including the plain uppercase category labels without pill backgrounds or borders.
