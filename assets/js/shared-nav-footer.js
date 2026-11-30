@@ -562,6 +562,11 @@ function initFaqAccordion() {
   }
 
   function initFinalCtaTreatment() {
+    // Contact-method sections contain WhatsApp and consultation links, but they
+    // are not full-bleed closing CTAs. The Contact page already has its own
+    // shared ending, so leave its in-page sections in the light content flow.
+    if (document.body.classList.contains('contact-page')) return;
+
     const sections = [...document.querySelectorAll('main section')];
     const candidates = sections.filter((section) => {
       const text = section.textContent.toLowerCase();
