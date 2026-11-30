@@ -35,7 +35,6 @@ function buildCommentSection(articleId, articleTitle) {
   section.setAttribute('aria-labelledby', 'blog-comments-title');
   section.dataset.articleId = articleId;
 
-  const kicker = makeElement('div', 'blog-kicker', 'Join the conversation');
   const title = makeElement('h2', '', 'Leave a Reply');
   title.id = 'blog-comments-title';
   const intro = makeElement('p', 'blog-comments-intro', 'Your email address will not be published. Required fields are marked * . Comments appear after review.');
@@ -103,7 +102,7 @@ function buildCommentSection(articleId, articleTitle) {
   status.setAttribute('role', 'status');
   status.setAttribute('aria-live', 'polite');
   form.append(status);
-  section.append(kicker, title, intro, list, form);
+  section.append(title, intro, list, form);
 
   return { section, form, list, status, submit, fields: { comment, name, email, website, save, honeypot } };
 }
@@ -185,10 +184,10 @@ async function initCommentSection(ui, db) {
     onSnapshot(commentsQuery, (snapshot) => {
       renderComments(list, snapshot.docs.map((item) => item.data()));
     }, () => {
-      list.replaceChildren(makeElement('p', 'blog-comments-empty', 'Comments are temporarily unavailable. Please try again later.'));
+      list.replaceChildren();
     });
   } catch {
-    list.replaceChildren(makeElement('p', 'blog-comments-empty', 'Comments are temporarily unavailable. Please try again later.'));
+    list.replaceChildren();
   }
 
   const savedDetails = localStorage.getItem('drey-blog-comment-details');

@@ -50,7 +50,8 @@
       {"source": "/work/itan-kitchen.html", "destination": "/work/itan-kitchen/", "type": 301},
       {"source": "/work/trackpoint.html", "destination": "/work/trackpoint/", "type": 301},
       {"source": "/work/vanguard-logistics.html", "destination": "/work/vanguard-logistics/", "type": 301},
-      {"source": "/work/lumina-estates.html", "destination": "/work/lumina-estates/", "type": 301}
+      {"source": "/work/lumina-estates.html", "destination": "/work/lumina-estates/", "type": 301},
+      {"source": "/work/cedar-grove-academy.html", "destination": "/work/cedar-grove-academy/", "type": 301}
     ],
     "rewrites": [
       {"source": "/blog", "destination": "/blog/index.html"},
@@ -63,6 +64,7 @@
       {"source": "/work/trackpoint/", "destination": "/work/trackpoint.html"},
       {"source": "/work/vanguard-logistics/", "destination": "/work/vanguard-logistics.html"},
       {"source": "/work/lumina-estates/", "destination": "/work/lumina-estates.html"},
+      {"source": "/work/cedar-grove-academy/", "destination": "/work/cedar-grove-academy.html"},
       {"source": "/about", "destination": "/about.html"},
       {"source": "/work", "destination": "/work.html"},
       {"source": "/contact", "destination": "/contact.html"},
