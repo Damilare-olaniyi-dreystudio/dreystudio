@@ -918,11 +918,14 @@
           if (!response.ok) throw new Error('Request failed');
 
           if (typeof window.gtag === 'function') {
-            window.gtag('event', 'consultation_submit', {
+            const formEventParams = {
               form_name: 'consultation-form',
               form_location: 'consultation_page',
               page_path: window.location.pathname
-            });
+            };
+            window.gtag('event', 'form_submit', formEventParams);
+            window.gtag('event', 'lead_form_success', formEventParams);
+            window.gtag('event', 'consultation_submit', formEventParams);
           }
 
           form.reset();

@@ -346,7 +346,11 @@
           form.reset();
           status.dataset.state = 'success';
           status.textContent = 'Thank you. Your project details have been sent; we’ll be in touch.';
-          if (typeof window.gtag === 'function') window.gtag('event', 'form_submit', { form_name: 'home-project-form', form_location: 'homepage_project_section', page_path: window.location.pathname });
+          if (typeof window.gtag === 'function') {
+            const eventParams = { form_name: 'home-project-form', form_location: 'homepage_project_section', page_path: window.location.pathname };
+            window.gtag('event', 'form_submit', eventParams);
+            window.gtag('event', 'lead_form_success', eventParams);
+          }
         } catch (_) {
           status.dataset.state = 'error';
           status.textContent = 'We could not send your details right now. Please try again, or email hello@dreystudio.ng.';
