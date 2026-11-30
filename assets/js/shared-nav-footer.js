@@ -72,7 +72,7 @@ class="absolute left-0 w-64 rounded-lg bg-background dark:bg-background border b
       </div>
     </div>
 
-    <a class="text-on-surface-variant dark:text-on-surface-variant border-b-2 border-transparent hover:text-primary hover:border-primary transition-colors" href="/about">About</a>
+    <a class="text-on-surface-variant dark:text-on-surface-variant border-b-2 border-transparent hover:text-primary hover:border-primary transition-colors" href="/about/">About</a>
     <a data-nav-blog class="text-on-surface-variant dark:text-on-surface-variant border-b-2 border-transparent hover:text-primary hover:border-primary transition-colors" href="/blog/">Blog</a>
     <div class="relative group legal-nav-dropdown" aria-label="Legal links">
       <a href="/privacy-policy" class="text-on-surface-variant dark:text-on-surface-variant border-b-2 border-transparent hover:text-primary hover:border-primary transition-colors inline-flex items-center gap-2 min-h-[44px]" aria-haspopup="true" aria-expanded="false">
@@ -153,7 +153,7 @@ class="mobile-services-toggle"
         </div>
       </div>
 
-      <a class="text-on-surface-variant dark:text-on-surface-variant border-b-2 border-transparent hover:text-primary hover:border-primary transition-colors" href="/about">About</a>
+      <a class="text-on-surface-variant dark:text-on-surface-variant border-b-2 border-transparent hover:text-primary hover:border-primary transition-colors" href="/about/">About</a>
       <a data-nav-blog class="text-on-surface-variant dark:text-on-surface-variant border-b-2 border-transparent hover:text-primary hover:border-primary transition-colors" href="/blog/">Blog</a>
       <!-- Mobile Legal Accordion -->
       <div class="mobile-services-accordion mobile-legal-accordion" id="mobile-legal-accordion" data-expanded="false">
@@ -214,7 +214,7 @@ class="mobile-services-toggle"
           <li><a class="text-on-surface-variant hover:text-primary transition-colors" href="/">Home</a></li>
           <li><a class="text-on-surface-variant hover:text-primary transition-colors" href="/work">Case Study / Portfolio</a></li>
 		  <li><a class="text-on-surface-variant hover:text-primary transition-colors" href="/service/service">Our Services</a></li>
-		  <li><a class="text-on-surface-variant hover:text-primary transition-colors" href="/about">About</a></li>
+		  <li><a class="text-on-surface-variant hover:text-primary transition-colors" href="/about/">About</a></li>
 		  <li><a class="text-on-surface-variant hover:text-primary transition-colors" href="/blog/">Blog</a></li>
 		  <li><a class="text-on-surface-variant hover:text-primary transition-colors" href="/contact">Contact Us</a></li>
           <li><a class="text-on-surface-variant hover:text-primary transition-colors" href="/book-consultation">Book Consultation</a></li>
