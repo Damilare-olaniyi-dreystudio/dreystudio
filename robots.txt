@@ -1,6 +1,9 @@
 # Search engine crawlers
 User-agent: *
 Allow: /
+# Explicit crawl permission for the Ogbomoso page and its clean URL source path.
+Allow: /website-developer-ogbomoso
+Allow: /website-developer-ogbomoso.html
 Disallow: /blog/_template/
 
 # Google search crawler
