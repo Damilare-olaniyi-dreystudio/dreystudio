@@ -65,6 +65,7 @@
       {"source": "/work/vanguard-logistics/", "destination": "/work/vanguard-logistics.html"},
       {"source": "/work/lumina-estates/", "destination": "/work/lumina-estates.html"},
       {"source": "/work/cedar-grove-academy/", "destination": "/work/cedar-grove-academy.html"},
+      {"source": "/work/cavell-suites/", "destination": "/work/cavell-suites.html"},
       {"source": "/about", "destination": "/about.html"},
       {"source": "/work", "destination": "/work.html"},
       {"source": "/contact", "destination": "/contact.html"},
