@@ -1,11 +1,13 @@
 # Search engine crawlers
 User-agent: *
 Allow: /
-# Explicit crawl permission for the Ogbomoso and Dugbe location pages.
+# Explicit crawl permission for the Ogbomoso, Dugbe, and Mokola location pages.
 Allow: /website-developer-ogbomoso
 Allow: /website-developer-ogbomoso.html
 Allow: /website-developer-dugbe
 Allow: /website-developer-dugbe.html
+Allow: /website-developer-mokola
+Allow: /website-developer-mokola.html
 Disallow: /blog/_template/
 
 # Google search crawler
