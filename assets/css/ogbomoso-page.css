@@ -39,6 +39,7 @@
 }
 .ogbomoso-hero-inner { position: relative; z-index: 1; width: min(900px, 100%); margin: 0 auto; }
 .ogbomoso-eyebrow { display: inline-flex; align-items: center; min-height: 30px; padding: 6px 12px; border: 1px solid #ddd1f8; border-radius: 999px; background: #fff; color: var(--ogbomoso-purple-dark); font-size: 10px; font-weight: 750; letter-spacing: .13em; line-height: 1.2; text-transform: uppercase; }
+.ogbomoso-eyebrow--mobile { display: none; }
 .ogbomoso-hero h1 { max-width: 850px; margin: 23px auto 0; color: var(--ogbomoso-ink); font-size: clamp(2.55rem, 6.2vw, 5.1rem); font-weight: 750; letter-spacing: -.065em; line-height: 1.02; }
 .ogbomoso-hero h1 span { color: var(--ogbomoso-purple-dark); }
 .ogbomoso-hero-copy { max-width: 700px; margin: 20px auto 0; color: var(--ogbomoso-muted); font-size: clamp(15px, 1.45vw, 18px); line-height: 1.75; }
@@ -203,6 +204,9 @@
 @media (max-width: 600px) {
   .ogbomoso-main { width: calc(100% - 32px); padding-top: 66px; }
   .ogbomoso-hero { padding: 60px 18px 55px; }
+  .ogbomoso-hero .ogbomoso-eyebrow { white-space: nowrap; }
+  .ogbomoso-hero .ogbomoso-eyebrow--desktop { display: none; }
+  .ogbomoso-hero .ogbomoso-eyebrow--mobile { display: inline; }
   .ogbomoso-hero h1 { font-size: clamp(2.4rem, 12vw, 3.7rem); }
   .ogbomoso-hero-copy { font-size: 14px; }
   .ogbomoso-actions { flex-direction: column; align-items: stretch; width: min(100%, 360px); margin-right: auto; margin-left: auto; }
