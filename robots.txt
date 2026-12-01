@@ -1,7 +1,7 @@
 # Search engine crawlers
 User-agent: *
 Allow: /
-# Explicit crawl permission for Ogbomoso, Dugbe, Mokola, Iwo Road, Bodija, and Challenge location pages.
+# Explicit crawl permission for Ogbomoso, Dugbe, Mokola, Iwo Road, Bodija, Challenge, and Iseyin pages.
 Allow: /website-developer-ogbomoso
 Allow: /website-developer-ogbomoso.html
 Allow: /website-developer-dugbe
@@ -14,6 +14,8 @@ Allow: /website-developer-bodija
 Allow: /website-developer-bodija.html
 Allow: /website-developer-challenge
 Allow: /website-developer-challenge.html
+Allow: /website-developer-iseyin
+Allow: /website-developer-iseyin.html
 Disallow: /blog/_template/
 
 # Google search crawler
