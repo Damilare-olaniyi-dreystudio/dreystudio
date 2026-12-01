@@ -1,0 +1,14 @@
+/* Keep the shared included/project sections inset on location-page mobile layouts. */
+@media (max-width: 800px) {
+  .home-included,
+  .home-project-section {
+    padding-left: clamp(16px, 5vw, 24px);
+    padding-right: clamp(16px, 5vw, 24px);
+  }
+
+  .home-included-grid,
+  .home-project-layout {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
