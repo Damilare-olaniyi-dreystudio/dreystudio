@@ -700,8 +700,70 @@ body.blog-page.blog-article-light {
 }
 
 /* Specific refinements for the Ibadan Google inquiries article. */
+body.blog-article-light .blog-article-toc { margin: 28px 0 34px; padding: 22px 24px; border: 1px solid #e5e0eb; border-radius: 16px; background: #fff; }
+body.blog-article-light .blog-article-toc h2 { margin: 0 0 12px; font-size: 1.15rem; }
+body.blog-article-light .blog-article-toc ol { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px 24px; margin: 0; padding-left: 20px; }
+body.blog-article-light .blog-article-toc li { padding-left: 3px; line-height: 1.5; }
+body.blog-article-light .blog-article-toc a { color: #7041c5; text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 600px) { body.blog-article-light .blog-article-toc { padding: 18px; } body.blog-article-light .blog-article-toc ol { grid-template-columns: 1fr; gap: 8px; } }
 body.blog-article-light.blog-ibadan-inquiries .blog-breadcrumb { gap: 7px; font-size: 11.5px; }
 body.blog-article-light.blog-ibadan-inquiries .blog-contact-strip .home-contact-strip-inner { grid-template-columns: repeat(4, minmax(0, 1fr)); max-width: 1180px; }
 @media (min-width: 701px) and (max-width: 1050px) {
   body.blog-article-light.blog-ibadan-inquiries .blog-contact-strip .home-contact-strip-inner { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* Strong, single-open FAQ accordion for the Ibadan website designers article. */
+body.blog-article-light.blog-ibadan-designers .blog-faq { max-width: 850px; margin: 54px auto 0; }
+body.blog-article-light.blog-ibadan-designers .blog-faq details {
+  margin: 12px 0;
+  overflow: hidden;
+  border: 1px solid #ded6e9;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 3px 12px rgb(40 24 62 / 4%);
+}
+body.blog-article-light.blog-ibadan-designers .blog-faq summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 18px 20px;
+  color: #241c30;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 750;
+  line-height: 1.45;
+  list-style: none;
+}
+body.blog-article-light.blog-ibadan-designers .blog-faq summary::-webkit-details-marker { display: none; }
+body.blog-article-light.blog-ibadan-designers .blog-faq summary:focus-visible { outline: 3px solid #7041c5; outline-offset: -4px; border-radius: 12px; }
+body.blog-article-light.blog-ibadan-designers .blog-faq summary::after {
+  display: grid;
+  flex: 0 0 30px;
+  width: 30px;
+  height: 30px;
+  place-items: center;
+  border: 1px solid #6f43a5;
+  border-radius: 50%;
+  background: #eee5fa;
+  color: #43206f !important;
+  content: '+';
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 1;
+}
+body.blog-article-light.blog-ibadan-designers .blog-faq details[open] { border-color: #b6a0d3; background: #fcfaff; }
+body.blog-article-light.blog-ibadan-designers .blog-faq details[open] summary::after { border-color: #4c267c; background: #e4d7f4; color: #35165d !important; content: '−'; }
+body.blog-article-light.blog-ibadan-designers .blog-faq details p {
+  max-width: 760px;
+  margin: 0;
+  padding: 0 68px 20px 20px;
+  color: #393342;
+  font-size: 15px;
+  line-height: 1.7;
+}
+@media (max-width: 600px) {
+  body.blog-article-light.blog-ibadan-designers .blog-faq summary { gap: 12px; padding: 16px; font-size: 15px; }
+  body.blog-article-light.blog-ibadan-designers .blog-faq summary::after { flex-basis: 28px; width: 28px; height: 28px; }
+  body.blog-article-light.blog-ibadan-designers .blog-faq details p { padding: 0 16px 17px; }
 }
