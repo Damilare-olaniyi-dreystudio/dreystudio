@@ -1,5 +1,9 @@
 ## Persistent UI and content rules (25 November 2026)
 
+### 6 December 2026 — AI crawler discovery files and Organization schema
+
+The site root uses Firebase Hosting with `public: "."`. Keep `robots.txt` and `llms.txt` at the repository root so they are served at `/robots.txt` and `/llms.txt`. The current robots file allows Googlebot and named AI crawlers, preserves the `/blog/_template/` restriction, and references `https://dreystudio.ng/sitemap.xml`. The existing `llms.txt` summarizes the studio, key pages, discovery documentation and verified contact channels; update it only when repository facts or routes change. The homepage contains JSON-LD for ProfessionalService, Organization and FAQPage. Keep Organization details aligned with verified repository facts and the existing social profile URLs; do not invent company facts.
+
 - Use clear, direct headings visitors understand on first read. Avoid jargon, technical phrasing and long or ambiguous section titles.
 - Case-study hero headlines must be short, specific to the client’s business and distinct across projects. State the business problem solved or value delivered; avoid generic “X, Made Clear” or “X, Easier to…” patterns, formulaic “How we built…” titles and generic “website built for…” headlines. Name Drey Studio when it makes the result clearer. Keep outcome sections focused on business value such as discoverability, enquiries, booking/revenue opportunity and customer confidence, separate from a list of site features. Never invent performance figures or claim measured results without evidence. Keep mobile hero H1s concise enough to fit in two or three lines.
 - Case-study business-outcome headings should be specific to the client and the problem or value the website addresses. Use clear, confident language, vary the phrasing between projects and avoid generic or jargon-heavy titles.
