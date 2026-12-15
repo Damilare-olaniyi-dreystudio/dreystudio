@@ -22,6 +22,7 @@
     ],
     "cleanUrls": true,
     "redirects": [
+      {"source": "/assets/images/blog/work-with-nigerian-web-studio-from-abroad.png", "destination": "/assets/images/blog/work-with-nigerian-web-studio-from-abroad.webp", "type": 301},
       {"source": "/work/", "destination": "/work", "type": 301},
       {"source": "/service", "destination": "/service/service", "type": 301},
       {"source": "/service/", "destination": "/service/service", "type": 301},

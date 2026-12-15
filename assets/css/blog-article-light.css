@@ -687,10 +687,48 @@ body.blog-page.blog-article-light {
 .blog-article-light.blog-business-needs .blog-comparison-table tr:last-child > * { border-bottom: 0; }
 .blog-article-light.blog-business-needs .blog-article-body > p:first-of-type { color: #292632 !important; }
 
+.blog-article-light.blog-remote-studio .blog-table-wrap {
+  margin: 20px 0 30px;
+  border: 1px solid var(--article-line);
+  border-radius: 12px;
+  background: #fff;
+  scrollbar-color: #c8b1f1 #f5f2f9;
+}
+.blog-article-light.blog-remote-studio .blog-article-body table {
+  width: 100%;
+  min-width: 560px;
+  border-collapse: collapse;
+  background: #fff;
+  color: #393641;
+  font-size: 14px;
+  line-height: 1.55;
+}
+.blog-article-light.blog-remote-studio .blog-article-body th,
+.blog-article-light.blog-remote-studio .blog-article-body td {
+  padding: 13px 15px;
+  border-bottom: 1px solid var(--article-line);
+  text-align: left;
+  vertical-align: top;
+}
+.blog-article-light.blog-remote-studio .blog-article-body thead th {
+  background: #f6f3fb;
+  color: var(--article-ink);
+  font-weight: 700;
+}
+.blog-article-light.blog-remote-studio .blog-article-body tbody th {
+  background: #faf8fd;
+  color: var(--article-ink);
+  font-weight: 650;
+}
+.blog-article-light.blog-remote-studio .blog-article-body tbody td { background: #fff; color: #393641; }
+.blog-article-light.blog-remote-studio .blog-article-body tr:last-child > * { border-bottom: 0; }
+.blog-article-light.blog-remote-studio .blog-table-wrap::before { display: none; }
+
 @media (max-width: 760px) {
   .blog-article-light.blog-business-needs .ecommerce-prototype-banner { margin-bottom: 20px; border-radius: 13px; }
   .blog-article-light.blog-business-needs .blog-sign-card { margin-top: 16px; padding-top: 13px; }
   .blog-article-light.blog-business-needs .blog-comparison-wrap::before { display: block; padding: 8px 12px; border-bottom: 1px solid var(--article-line); background: #faf8fd; color: #514b5a; content: "Swipe to compare"; font-size: 12px; }
+  .blog-article-light.blog-remote-studio .blog-table-wrap::before { display: block; padding: 8px 12px; border-bottom: 1px solid var(--article-line); background: #faf8fd; color: #514b5a; content: "Swipe to compare prices and scope"; font-size: 12px; }
 }
 
 @media (max-width: 760px) {
