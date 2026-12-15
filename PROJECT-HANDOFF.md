@@ -1,5 +1,11 @@
 ## Persistent UI and content rules (25 November 2026)
 
+### 15 December 2026 — Mobile app cost article added
+
+- Added `/blog/mobile-app-development-cost-nigeria-2027/` using the e-commerce cost article as the design and ending reference. It includes Damilare Olaniyi attribution, a 2027 title, a custom local editorial banner, Quick Answer, one-column content, recommendations, the working comments integration, the standard enquiry/contact/CTA/footer ending and eight visible FAQs matching FAQPage JSON-LD. Added the listing card and sitemap entry.
+- Drey Studio's mobile app pricing is: Custom MVP (Starter), ₦1,500,000 – ₦8,000,000; Mid-Tier Business App, ₦8,000,000 – ₦25,000,000; Complex / Enterprise, ₦30,000,000 – ₦90,000,000+. Do not add a No-Code / Template App tier. Custom cross-platform apps use React Native and Expo for Android and iOS. Keep price text regular weight.
+- The article's USD equivalents are approximate conversions using ₦1,397.53 per US$1, the CBN NFEM weighted-average rate dated December 14, 2026. Refresh the rate and USD amounts when the article's pricing is next updated; the naira prices are Drey Studio's listed estimates.
+
 ### 14 December 2026 — Remote-client article added
 
 - Added `/blog/work-with-nigerian-web-studio-from-abroad/` using the established light blog template, with Damilare Olaniyi attribution, Quick Answer, readable comparison tables, seven FAQs matching FAQPage JSON-LD, related articles, functioning comments integration, the standard project enquiry/contact/CTA/footer ending, and a local editorial banner. Added it to the blog topic directory and latest-article list, and to the XML sitemap. The article uses the five stages documented on the website development service page and links to current Drey Studio service, pricing, case-study, about and consultation pages.

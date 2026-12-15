@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="840" viewBox="0 0 1600 840" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="118" y1="52" x2="1450" y2="818" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FBFAFD"/>
+      <stop offset="1" stop-color="#EEE8FA"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="1050" y1="146" x2="1392" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FDFCFF"/>
+      <stop offset="1" stop-color="#F5F0FC"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="1020" y1="234" x2="1350" y2="502" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A985F3"/>
+      <stop offset="1" stop-color="#7544D2"/>
+    </linearGradient>
+    <filter id="deviceShadow" x="800" y="50" width="800" height="840" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="15"/>
+      <feOffset dy="18"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.18"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1600" height="840" rx="34" fill="url(#bg)"/>
+  <circle cx="1354" cy="87" r="224" fill="#DCCBFA" fill-opacity=".42"/>
+  <circle cx="882" cy="809" r="224" fill="#DCCBFA" fill-opacity=".3"/>
+  <path d="M764 121C879 82 931 114 974 180M766 733c86 42 160 38 230-8" stroke="#C8B2F1" stroke-width="2" stroke-dasharray="7 10"/>
+  <rect x="98" y="104" width="188" height="44" rx="22" fill="#E8DDFB"/>
+  <text x="122" y="133" fill="#5B3A97" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2">DREY STUDIO</text>
+  <text x="96" y="254" fill="#231E2B" font-family="Inter, Arial, sans-serif" font-size="68" font-weight="700" letter-spacing="-2">Mobile app</text>
+  <text x="96" y="334" fill="#231E2B" font-family="Inter, Arial, sans-serif" font-size="68" font-weight="700" letter-spacing="-2">cost in Nigeria</text>
+  <text x="96" y="414" fill="#8958E8" font-family="Inter, Arial, sans-serif" font-size="68" font-weight="700" letter-spacing="-2">2027</text>
+  <rect x="99" y="467" width="92" height="5" rx="2.5" fill="#8958E8"/>
+  <text x="98" y="526" fill="#56515D" font-family="Inter, Arial, sans-serif" font-size="23">Three project tiers. Clear scope. Built for Android and iOS.</text>
+  <text x="98" y="570" fill="#56515D" font-family="Inter, Arial, sans-serif" font-size="23">See what affects the price before you plan your app.</text>
+  <g filter="url(#deviceShadow)">
+    <rect x="1000" y="82" width="365" height="704" rx="48" fill="#211D27"/>
+    <rect x="1013" y="96" width="339" height="674" rx="38" fill="url(#screen)"/>
+    <rect x="1120" y="109" width="124" height="20" rx="10" fill="#211D27"/>
+    <circle cx="1277" cy="119" r="5" fill="#514A58"/>
+    <text x="1046" y="177" fill="#766D7E" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4">YOUR BUSINESS</text>
+    <text x="1046" y="215" fill="#28232D" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="700">Welcome back</text>
+    <rect x="1045" y="240" width="275" height="150" rx="23" fill="url(#accent)"/>
+    <text x="1068" y="278" fill="#F7F2FF" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600">PROJECT OVERVIEW</text>
+    <text x="1068" y="321" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700">Orders this week</text>
+    <text x="1068" y="362" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700">128</text>
+    <path d="M1189 355l24-24 20 12 34-40 29 20" stroke="#E8DDFB" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1047" y="432" fill="#28232D" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700">Quick actions</text>
+    <rect x="1046" y="451" width="128" height="111" rx="18" fill="#FFFFFF" stroke="#E6E0ED"/>
+    <rect x="1187" y="451" width="133" height="111" rx="18" fill="#FFFFFF" stroke="#E6E0ED"/>
+    <circle cx="1081" cy="488" r="17" fill="#EEE7FA"/><path d="M1075 488h12m-6-6v12" stroke="#8958E8" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="1223" cy="488" r="17" fill="#EEE7FA"/><path d="M1217 488l4 4 8-9" stroke="#8958E8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1062" y="532" fill="#47414D" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600">New booking</text>
+    <text x="1202" y="532" fill="#47414D" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600">Track order</text>
+    <text x="1047" y="601" fill="#28232D" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700">Recent activity</text>
+    <rect x="1046" y="618" width="274" height="56" rx="14" fill="#FFFFFF" stroke="#E6E0ED"/>
+    <circle cx="1075" cy="646" r="13" fill="#EDE5FA"/><path d="M1070 647h10m-5-5v10" stroke="#8958E8" stroke-width="2" stroke-linecap="round"/>
+    <rect x="1099" y="636" width="110" height="7" rx="3.5" fill="#B8B1C1"/><rect x="1099" y="650" width="76" height="6" rx="3" fill="#DED9E5"/>
+    <rect x="1280" y="640" width="21" height="10" rx="5" fill="#E3F5EC"/>
+    <rect x="1046" y="687" width="274" height="56" rx="14" fill="#FFFFFF" stroke="#E6E0ED"/>
+    <circle cx="1075" cy="715" r="13" fill="#EDE5FA"/><path d="M1070 715h10m-5-5v10" stroke="#8958E8" stroke-width="2" stroke-linecap="round"/>
+    <rect x="1099" y="705" width="122" height="7" rx="3.5" fill="#B8B1C1"/><rect x="1099" y="719" width="82" height="6" rx="3" fill="#DED9E5"/>
+    <rect x="1280" y="709" width="21" height="10" rx="5" fill="#E3F5EC"/>
+  </g>
+  <g filter="url(#deviceShadow)">
+    <rect x="1310" y="343" width="207" height="397" rx="33" fill="#28232D"/>
+    <rect x="1320" y="354" width="187" height="375" rx="25" fill="#FCFAFF"/>
+    <rect x="1379" y="362" width="69" height="12" rx="6" fill="#28232D"/>
+    <text x="1340" y="414" fill="#70677A" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1">MY ACCOUNT</text>
+    <text x="1340" y="447" fill="#28232D" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700">Next step</text>
+    <rect x="1340" y="466" width="147" height="84" rx="15" fill="#EAE1F9"/>
+    <circle cx="1367" cy="493" r="12" fill="#8958E8"/><path d="M1362 493h10m-5-5v10" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <rect x="1389" y="484" width="76" height="6" rx="3" fill="#9A8BAE"/><rect x="1389" y="497" width="56" height="6" rx="3" fill="#C4BAD2"/>
+    <rect x="1355" y="521" width="115" height="17" rx="8.5" fill="#8958E8"/>
+    <text x="1340" y="582" fill="#28232D" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700">Useful features</text>
+    <rect x="1340" y="598" width="147" height="36" rx="11" fill="#FFFFFF" stroke="#E5DFEB"/>
+    <circle cx="1359" cy="616" r="8" fill="#EDE5FA"/><path d="M1356 616h6m-3-3v6" stroke="#8958E8" stroke-width="1.5" stroke-linecap="round"/>
+    <rect x="1375" y="612" width="74" height="6" rx="3" fill="#B8B1C1"/>
+    <rect x="1340" y="643" width="147" height="36" rx="11" fill="#FFFFFF" stroke="#E5DFEB"/>
+    <circle cx="1359" cy="661" r="8" fill="#EDE5FA"/><path d="M1356 661h6m-3-3v6" stroke="#8958E8" stroke-width="1.5" stroke-linecap="round"/>
+    <rect x="1375" y="657" width="82" height="6" rx="3" fill="#B8B1C1"/>
+    <rect x="1340" y="690" width="147" height="24" rx="12" fill="#28232D"/>
+  </g>
+  <rect x="97" y="655" width="265" height="72" rx="20" fill="#FFFFFF" fill-opacity=".78" stroke="#E0D7EB"/>
+  <circle cx="132" cy="691" r="18" fill="#E9DDFB"/><path d="M124 691h16m-8-8v16" stroke="#8958E8" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="164" y="686" fill="#3C3544" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700">Custom app project</text>
+  <text x="164" y="707" fill="#6B6472" font-family="Inter, Arial, sans-serif" font-size="13">Scope • timeline • budget</text>
+</svg>
