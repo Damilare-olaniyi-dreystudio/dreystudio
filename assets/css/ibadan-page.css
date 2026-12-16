@@ -165,8 +165,11 @@
 .ibadan-seo-note { max-width: 760px; margin: 19px auto 0; color: var(--ibadan-muted); font-size: 11px; line-height: 1.65; text-align: center; }
 
 .ibadan-pricing { padding: clamp(36px, 5vw, 54px); border: 1px solid #e3d9f2; border-radius: 18px; background: linear-gradient(135deg, #f0e9fb, #fff 68%); text-align: center; }
-.ibadan-pricing h2 { max-width: 760px; margin: 12px auto 0; color: var(--ibadan-ink); font-size: clamp(1.9rem, 3.8vw, 3rem); font-weight: 740; letter-spacing: -.05em; line-height: 1.1; }
+.ibadan-pricing h2 { max-width: 760px; margin: 12px auto 0; color: var(--ibadan-ink); font-size: clamp(1.9rem, 3.8vw, 3rem); font-weight: 740; letter-spacing: -.05em; line-height: 1.1; scroll-margin-top: 96px; }
 .ibadan-pricing > p { max-width: 680px; margin: 14px auto 0; color: var(--ibadan-muted); font-size: 13px; line-height: 1.75; }
+.ibadan-price-starting { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; max-width: 620px; margin: 24px auto 0; text-align: left; }
+.ibadan-price-starting > div { display: flex; min-height: 76px; align-items: center; justify-content: space-between; gap: 16px; padding: 16px 18px; border: 1px solid #e3d9f2; border-radius: 12px; background: #fff; color: var(--ibadan-ink); font-size: 13px; line-height: 1.45; }
+.ibadan-price-starting > div span:last-child { color: var(--ibadan-purple-dark); font-weight: 600; white-space: nowrap; }
 .ibadan-pricing .ibadan-actions { margin-top: 24px; }
 
 .ibadan-faq { max-width: 850px; margin: 0 auto; }
@@ -215,6 +218,8 @@
   .ibadan-service-card { min-height: 0; padding: 21px; }
   .ibadan-seo-item { min-height: 0; }
   .ibadan-pricing { padding: 28px 19px; }
+  .ibadan-price-starting { grid-template-columns: 1fr; margin-top: 19px; }
+  .ibadan-price-starting > div { min-height: 66px; padding: 14px; }
   .ibadan-faq-item > button { min-height: 62px; font-size: 13px; }
 }
 @media (prefers-reduced-motion: reduce) {
