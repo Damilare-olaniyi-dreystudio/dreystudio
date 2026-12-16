@@ -1,5 +1,9 @@
 ## Persistent UI and content rules (25 November 2026)
 
+### 16 December 2026 — Confirmed business location and contact wording
+
+- Describe Drey Studio as based in Ibadan, Nigeria, and working remotely with businesses across Nigeria and internationally. Do not use Adegbayi as a public location. Use the verified public phone `+234 901 973 5169` and email `hello@dreystudio.ng` consistently. Calls can be scheduled through the consultation booking page.
+
 ### 15 December 2026 — Mobile app cost article added
 
 - Added `/blog/mobile-app-development-cost-nigeria-2027/` using the e-commerce cost article as the design and ending reference. It includes Damilare Olaniyi attribution, a 2027 title, a custom local editorial banner, Quick Answer, one-column content, recommendations, the working comments integration, the standard enquiry/contact/CTA/footer ending and eight visible FAQs matching FAQPage JSON-LD. Added the listing card and sitemap entry.
