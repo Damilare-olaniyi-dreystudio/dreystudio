@@ -1,0 +1,1 @@
+(function(){function renderCardIcons(){if(window.lucide&&typeof window.lucide.createIcons==='function'){window.lucide.createIcons();}}if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',renderCardIcons,{once:true});}else{renderCardIcons();}})();

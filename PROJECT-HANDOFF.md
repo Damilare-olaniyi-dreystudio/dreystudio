@@ -1,5 +1,10 @@
 ## Persistent UI and content rules (25 November 2026)
 
+### 17 December 2026 — Outline icon rollout, Phase 1
+
+Replaced numbered service and feature markers with Lucide outline icons on Home, About, Pricing, the Services directory, Business Website Development and E-commerce Website Development. Shared styling uses 54px rounded Drey-purple tiles with a 1.65px outline stroke, matching the WordPress service page. The e-commerce customer journey and all ordered process/timeline numbers remain intact. Continue with the 15 location pages, then the 10 case studies; replace only numbered feature, benefit, service or project-priority cards where an icon adds meaning.
+
+
 ### 17 December 2026 — E-commerce features and nine-step process
 
 Expanded `/service/ecommerce-website-development-nigeria.html` with six e-commerce feature cards and rebuilt its former four-card process as a nine-step vertical timeline following the homepage process layout. Keep future e-commerce page edits aligned with this hierarchy: store-specific features, then the numbered process with two relevant local process visuals per step. Describe advanced delivery, account, reporting and follow-up functions as part of the agreed project scope; the ₦350,000 package remains limited to its published inclusions.

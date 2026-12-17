@@ -1,0 +1,7 @@
+.card-icon-tile{display:grid;width:54px;height:54px;flex:0 0 54px;place-items:center;border-radius:14px;background:#8958e8;color:#fff}
+.card-icon-tile svg{display:block;width:25px;height:25px;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.65}
+.pricing-factor>.card-icon-tile{display:grid;margin-bottom:18px;color:#fff}
+.svc-service>.card-icon-tile,.svc-service-copy>.card-icon-tile{margin-bottom:18px}
+.bw-build-feature>.card-icon-tile{margin-bottom:15px}
+.ecom-feature-card>.card-icon-tile{margin-bottom:16px}
+@media(max-width:640px){.pricing-factor>.card-icon-tile{margin-bottom:14px}}
