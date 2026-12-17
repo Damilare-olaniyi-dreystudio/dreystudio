@@ -12,6 +12,10 @@ Added `/service/website-redesign-ibadan.html` as a local draft using the light s
 
 Started the wider card-icon rollout after the user resumed it. Replaced numbered service and feature markers with Lucide outline icons on the home, About, Pricing, Services directory, Business Website Development and E-commerce Website Development pages. Shared styling uses 54px rounded Drey-purple tiles and a 1.65px outline stroke, matching the WordPress service page. The e-commerce customer journey and all ordered process/timeline numbers remain intact. Continue with the 15 location pages and 10 case studies in later phases, replacing only numbered feature, benefit, service or project-priority cards where an icon adds meaning.
 
+### 17 December 2026 — Outline icon rollout, Phase 2
+
+Replaced the service-card numbers on all 15 location pages with matching Lucide outline icons: nine cards on Ibadan and six on each other city/region page. Reused the shared 54px Drey-purple tile and added location-specific heading spacing. Preserved every numbered nine-step process. Next: review the 10 case studies and add icons only where project-priority cards use decorative numbers.
+
 ### 17 December 2026 — Service-card icon treatment
 
 On the WordPress service page, replaced numeric card markers with relevant Lucide outline icons in 54px rounded Drey-purple tiles above the card headings, matching the supplied reference’s lighter line weight while preserving the site palette. The page loads the pinned Lucide 1.92.0 browser script from unpkg and initializes icons after the DOM loads. Use this icon treatment for relevant service feature/benefit cards when applying the requested wider card refinement; do not add icons to cards where they add no meaning.
@@ -916,3 +920,8 @@ Validation passed for all 55 current public HTML pages: each page has a unique, 
 ### 17 December 2026 — Pre-commit cleanup
 
 Removed extra trailing blank lines from `index.html` and `service/business-website-design-in-nigeria.html` after the staged whitespace check; no page content changed.
+
+
+### 17 December 2026 — Review of remaining local changes
+
+Kept the validated Phase 2 location-card icon rollout (six service-card icons per location page, nine on Ibadan), the required location spacing stylesheet and the blog-template shared-navigation cache-version update. Restored the master specification and existing helper scripts. Included removal of obsolete `.bak` and `.sessionbak` snapshots as repository housekeeping. Local research notes, OG capture helpers/samples, and skill-package artifacts remain workspace-only and are not part of the website commit.
