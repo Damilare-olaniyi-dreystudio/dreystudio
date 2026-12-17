@@ -1,9 +1,28 @@
 ## Persistent UI and content rules (25 November 2026)
 
+### Next-session reminder — wider icon rollout
+
+The user asked to revisit the remaining page-card icon work next time. The inventory found 31 candidate pages; six core pages were already updated before this reminder, and the WordPress service page now uses the same Lucide tile style. When the user resumes this, check the current status and continue only on cards where replacing a decorative number with a relevant icon improves clarity. Keep sequential process, journey and timeline numbers.
+
+### 17 December 2026 — Website redesign service page in Ibadan
+
+Added `/service/website-redesign-ibadan.html` as a local draft using the light service-page layout, Lucide outline tiles on benefit and feature cards, a nine-step numbered redesign process, project examples, pricing guidance, FAQs and the shared ending. The clean route is `/service/website-redesign-ibadan`; it is linked from the service directory and desktop/mobile navigation, and included in Firebase routing, `_redirects` and the sitemap. Do not claim redesign-specific client results or a fixed redesign price without verified details. Keep Drey Studio's location wording accurate: based in Ibadan, serving Nigeria and international clients remotely; calls can be scheduled. The page remains local for user review and is not published.
+
 ### 17 December 2026 — Outline icon rollout, Phase 1
 
-Replaced numbered service and feature markers with Lucide outline icons on Home, About, Pricing, the Services directory, Business Website Development and E-commerce Website Development. Shared styling uses 54px rounded Drey-purple tiles with a 1.65px outline stroke, matching the WordPress service page. The e-commerce customer journey and all ordered process/timeline numbers remain intact. Continue with the 15 location pages, then the 10 case studies; replace only numbered feature, benefit, service or project-priority cards where an icon adds meaning.
+Started the wider card-icon rollout after the user resumed it. Replaced numbered service and feature markers with Lucide outline icons on the home, About, Pricing, Services directory, Business Website Development and E-commerce Website Development pages. Shared styling uses 54px rounded Drey-purple tiles and a 1.65px outline stroke, matching the WordPress service page. The e-commerce customer journey and all ordered process/timeline numbers remain intact. Continue with the 15 location pages and 10 case studies in later phases, replacing only numbered feature, benefit, service or project-priority cards where an icon adds meaning.
 
+### 17 December 2026 — Service-card icon treatment
+
+On the WordPress service page, replaced numeric card markers with relevant Lucide outline icons in 54px rounded Drey-purple tiles above the card headings, matching the supplied reference’s lighter line weight while preserving the site palette. The page loads the pinned Lucide 1.92.0 browser script from unpkg and initializes icons after the DOM loads. Use this icon treatment for relevant service feature/benefit cards when applying the requested wider card refinement; do not add icons to cards where they add no meaning.
+
+The 31-page review identified Home, About, Pricing, Services, Business Website Development, E-commerce Website Development, 15 location pages and 10 case studies. Phase 1 is complete on the six core pages above. Continue with the 15 location pages, then the 10 case studies. Replace only non-sequential feature/service/benefit/priority card numbers where an icon adds meaning; preserve ordered process, journey and timeline numbers.
+
+Added a local WordPress project-scope illustration at `/assets/images/wordpress-service-scope.svg` for the WordPress service pricing panel. Keep the artwork and its descriptive alt text paired if the panel is reused or revised.
+
+### 17 December 2026 — WordPress service page in Ibadan
+
+Added `/service/wordpress-website-development-ibadan.html` as the WordPress service page, following the light service-page design and section hierarchy informed by the WordPress reference: practical features, a WordPress-versus-custom comparison, a nine-step build process, pricing guidance, FAQs and the shared site ending. Use only verified Drey Studio details; do not assign an unverified fixed WordPress price or imply WordPress-specific client outcomes. The clean route is `/service/wordpress-website-development-ibadan`, and the page is included in Firebase routing, `_redirects`, sitemap, service directory and desktop/mobile navigation. When a future WordPress-specific package or portfolio example is verified, update the page with that evidence.
 
 ### 17 December 2026 — E-commerce features and nine-step process
 
@@ -693,3 +712,207 @@ Changed the Cavell Suites and Nexus Construction hero headlines to concise, dist
 Every case-study page uses the exact same gallery layout: four equal screenshot cards in a two-column desktop grid, stacked in one column on mobile. Gallery images must be direct screenshots of the actual client website captured from its live URL, never device mockups or framed artwork. Scroll through pages to trigger lazy-loaded media and wait until the images in the selected view have finished loading before capture. This rule applies to gallery screenshots only; keep the separately chosen case-study hero image untouched. Keep each project’s screenshots and captions specific to its own website. Known screenshot sources: Cavell Suites — https://cavell-suite.vercel.app/; Nexus Construction — https://mx4uwod2dkq72.kimi.page/; TrackPoint Logistics — https://trackpoint-beta.vercel.app/; Ẹ̀WÀ Fashion — https://ewa-fashion.vercel.app/; IDERA Estate — https://idera-estate.pxxl.click/; Ìtàn Kitchen — https://itan-kitchen.vercel.app/; Lumina Estates — https://lumnarealestate.netlify.app/; AURA Skincare — https://virelleskin.netlify.app/; Vanguard Logistics — https://vanguardlog-rtg4wwj2.manus.space/. These source URLs are for capturing/review only; do not add live-site links to case-study pages. Keep the shared case-study ending identical across pages, including the plain uppercase category labels without pill backgrounds or borders.
 
 - For every blog article, show prices in regular text weight rather than bold. Preserve all FAQ questions and answers when shortening an article unless the user explicitly asks to change them.\n
+
+
+### 17 December 2026 — Current-hero social image refresh
+
+Recaptured the current rendered hero for each page listed below at 1200×630. Updated only the page-specific Open Graph and Twitter image URL, dimensions, type, card style and image alt text; existing search/social descriptions and page copy were preserved. The 20 pages previously confirmed to match their current hero were left unchanged.
+
+- **blog/ecommerce-website-cost-nigeria-2026/index.html** — refreshed assets/images/social/blog-ecommerce-website-cost-nigeria-2026-hero-og.png from the current rendered hero (1200×630 PNG, 59082 bytes); Open Graph and Twitter image URLs, dimensions, type, large-card setting and alt text updated. Page descriptions were preserved.
+
+- **blog/how-much-does-a-website-cost-in-nigeria-2026/index.html** — refreshed assets/images/social/blog-how-much-does-a-website-cost-in-nigeria-2026-hero-og.png from the current rendered hero (1200×630 PNG, 64825 bytes); Open Graph and Twitter image URLs, dimensions, type, large-card setting and alt text updated. Page descriptions were preserved.
+
+- **blog/how-to-choose-website-developer-nigeria-2026/index.html** — refreshed assets/images/social/blog-how-to-choose-website-developer-nigeria-2026-hero-og.png from the current rendered hero (1200×630 PNG, 55458 bytes); Open Graph and Twitter image URLs, dimensions, type, large-card setting and alt text updated. Page descriptions were preserved.
+
+- **blog/how-to-get-more-inquiries-from-google-ibadan/index.html** — refreshed assets/images/social/blog-how-to-get-more-inquiries-from-google-ibadan-hero-og.png from the current rendered hero (1200×630 PNG, 53125 bytes); Open Graph and Twitter image URLs, dimensions, type, large-card setting and alt text updated. Page descriptions were preserved.
+
+- **blog/mobile-app-development-cost-nigeria-2027/index.html** — refreshed assets/images/social/blog-mobile-app-development-cost-nigeria-2027-hero-og.png from the current rendered hero (1200×630 PNG, 65760 bytes); Open Graph and Twitter image URLs, dimensions, type, large-card setting and alt text updated. Page descriptions were preserved.
+
+- **blog/professional-business-website-nigeria/index.html** — refreshed assets/images/social/blog-professional-business-website-nigeria-hero-og.png from the current rendered hero (1200×630 PNG, 57780 bytes); Open Graph and Twitter image URLs, dimensions, type, large-card setting and alt text updated. Page descriptions were preserved.
+
+- **blog/signs-your-business-needs-a-website-2026/index.html** — refreshed assets/images/social/blog-signs-your-business-needs-a-website-2026-hero-og.png from the current rendered hero (1200×630 PNG, 57617 bytes); Open Graph and Twitter image URLs, dimensions, type, large-card setting and alt text updated. Page descriptions were preserved.
+
+- **blog/top-web-designers-in-nigeria-2026/index.html** — refreshed assets/images/social/blog-top-web-designers-in-nigeria-2026-hero-og.png from the current rendered hero (1200×630 PNG, 70245 bytes); Open Graph and Twitter image URLs, dimensions, type, large-card setting and alt text updated. Page descriptions were preserved.
+
+- **blog/top-website-designers-in-ibadan/index.html** — refreshed assets/images/social/blog-top-website-designers-in-ibadan-hero-og.png from the current rendered hero (1200×630 PNG, 66801 bytes); Open Graph and Twitter image URLs, dimensions, type, large-card setting and alt text updated. Page descriptions were preserved.
+
+- **blog/website-design-cost-ibadan/index.html** — refreshed assets/images/social/blog-website-design-cost-ibadan-hero-og.png from the current rendered hero (1200×630 PNG, 47868 bytes); Open Graph and Twitter image URLs, dimensions, type, large-card setting and alt text updated. Page descriptions were preserved.
+
+- **blog/website-redesign-signs-nigeria-2026/index.html** — refreshed assets/images/social/blog-website-redesign-signs-nigeria-2026-hero-og.png from the current rendered hero (1200×630 PNG, 54042 bytes); Open Graph and Twitter image URLs, dimensions, type, large-card setting and alt text updated. Page descriptions were preserved.
+
+- **blog/work-with-nigerian-web-studio-from-abroad/index.html** — refreshed assets/images/social/blog-work-with-nigerian-web-studio-from-abroad-hero-og.png from the current rendered hero (1200×630 PNG, 56389 bytes); Open Graph and Twitter image URLs, dimensions, type, large-card setting and alt text updated. Page descriptions were preserved.
+
+- **contact.html** — refreshed assets/images/social/contact-hero-og.png from the current rendered hero (1200×630 PNG, 53043 bytes); Open Graph and Twitter image URLs, dimensions, type, large-card setting and alt text updated. Page descriptions were preserved.
+
+- **index.html** — refreshed assets/images/social/homepage-hero-og.png from the current rendered hero (1200×630 PNG, 133181 bytes); Open Graph and Twitter image URLs, dimensions, type, large-card setting and alt text updated. Page descriptions were preserved.
+
+- **service/ecommerce-website-development-nigeria.html** — refreshed assets/images/social/service-ecommerce-website-development-nigeria-hero-og.png from the current rendered hero (1200×630 PNG, 243323 bytes); Open Graph and Twitter image URLs, dimensions, type, large-card setting and alt text updated. Page descriptions were preserved.
+
+- **service/wordpress-website-development-ibadan.html** — refreshed assets/images/social/service-wordpress-website-development-ibadan-hero-og.png from the current rendered hero (1200×630 PNG, 246937 bytes); Open Graph and Twitter image URLs, dimensions, type, large-card setting and alt text updated. Page descriptions were preserved.
+
+- **website-developer-abeokuta.html** — refreshed assets/images/social/website-developer-abeokuta-hero-og.png from the current rendered hero (1200×630 PNG, 219794 bytes); Open Graph and Twitter image URLs, dimensions, type, large-card setting and alt text updated. Page descriptions were preserved.
+
+- **website-developer-abuja.html** — refreshed assets/images/social/website-developer-abuja-hero-og.png from the current rendered hero (1200×630 PNG, 215892 bytes); Open Graph and Twitter image URLs, dimensions, type, large-card setting and alt text updated. Page descriptions were preserved.
+
+- **website-developer-benin-city.html** — refreshed assets/images/social/website-developer-benin-city-hero-og.png from the current rendered hero (1200×630 PNG, 219252 bytes); Open Graph and Twitter image URLs, dimensions, type, large-card setting and alt text updated. Page descriptions were preserved.
+
+- **website-developer-enugu.html** — refreshed assets/images/social/website-developer-enugu-hero-og.png from the current rendered hero (1200×630 PNG, 217241 bytes); Open Graph and Twitter image URLs, dimensions, type, large-card setting and alt text updated. Page descriptions were preserved.
+
+- **website-developer-ibadan.html** — refreshed assets/images/social/website-developer-ibadan-hero-og.png from the current rendered hero (1200×630 PNG, 222414 bytes); Open Graph and Twitter image URLs, dimensions, type, large-card setting and alt text updated. Page descriptions were preserved.
+
+- **website-developer-lagos.html** — refreshed assets/images/social/website-developer-lagos-hero-og.png from the current rendered hero (1200×630 PNG, 223639 bytes); Open Graph and Twitter image URLs, dimensions, type, large-card setting and alt text updated. Page descriptions were preserved.
+
+- **website-developer-nigeria.html** — refreshed assets/images/social/website-developer-nigeria-hero-og.png from the current rendered hero (1200×630 PNG, 204293 bytes); Open Graph and Twitter image URLs, dimensions, type, large-card setting and alt text updated. Page descriptions were preserved.
+
+- **website-developer-port-harcourt.html** — refreshed assets/images/social/website-developer-port-harcourt-hero-og.png from the current rendered hero (1200×630 PNG, 218286 bytes); Open Graph and Twitter image URLs, dimensions, type, large-card setting and alt text updated. Page descriptions were preserved.
+
+- **work/Nexus-Construction.html** — refreshed assets/images/social/work-nexus-construction-hero-og.png from the current rendered hero (1200×630 PNG, 75991 bytes); Open Graph and Twitter image URLs, dimensions, type, large-card setting and alt text updated. Page descriptions were preserved.
+
+- **work/cavell-suites.html** — refreshed assets/images/social/work-cavell-suites-hero-og.png from the current rendered hero (1200×630 PNG, 66216 bytes); Open Graph and Twitter image URLs, dimensions, type, large-card setting and alt text updated. Page descriptions were preserved.
+
+- **work/cedar-grove-academy.html** — refreshed assets/images/social/work-cedar-grove-academy-hero-og.png from the current rendered hero (1200×630 PNG, 68152 bytes); Open Graph and Twitter image URLs, dimensions, type, large-card setting and alt text updated. Page descriptions were preserved.
+
+- **work/ewa-fashion.html** — refreshed assets/images/social/work-ewa-fashion-hero-og.png from the current rendered hero (1200×630 PNG, 70575 bytes); Open Graph and Twitter image URLs, dimensions, type, large-card setting and alt text updated. Page descriptions were preserved.
+
+- **work/idera-estate.html** — refreshed assets/images/social/work-idera-estate-hero-og.png from the current rendered hero (1200×630 PNG, 67040 bytes); Open Graph and Twitter image URLs, dimensions, type, large-card setting and alt text updated. Page descriptions were preserved.
+
+- **work/itan-kitchen.html** — refreshed assets/images/social/work-itan-kitchen-hero-og.png from the current rendered hero (1200×630 PNG, 72693 bytes); Open Graph and Twitter image URLs, dimensions, type, large-card setting and alt text updated. Page descriptions were preserved.
+
+- **work/lumina-estates.html** — refreshed assets/images/social/work-lumina-estates-hero-og.png from the current rendered hero (1200×630 PNG, 71042 bytes); Open Graph and Twitter image URLs, dimensions, type, large-card setting and alt text updated. Page descriptions were preserved.
+
+- **work/skincare-website.html** — refreshed assets/images/social/work-skincare-website-hero-og.png from the current rendered hero (1200×630 PNG, 67910 bytes); Open Graph and Twitter image URLs, dimensions, type, large-card setting and alt text updated. Page descriptions were preserved.
+
+- **work/trackpoint.html** — refreshed assets/images/social/work-trackpoint-hero-og.png from the current rendered hero (1200×630 PNG, 69334 bytes); Open Graph and Twitter image URLs, dimensions, type, large-card setting and alt text updated. Page descriptions were preserved.
+
+- **work/vanguard-logistics.html** — refreshed assets/images/social/work-vanguard-logistics-hero-og.png from the current rendered hero (1200×630 PNG, 83624 bytes); Open Graph and Twitter image URLs, dimensions, type, large-card setting and alt text updated. Page descriptions were preserved.
+
+Run result: 34/34 pages refreshed; 0 capture or validation failures.
+
+- **Homepage OG filename consistency** — retained the established `homepage-hero-og.png` URL while replacing its pixels with the refreshed current homepage hero capture; updated matching Open Graph/Twitter references and corrected the helper’s homepage slug.
+
+
+### 17 December 2026 — Navigation-inclusive social OG refresh
+
+Refreshed the full set of 55 current public HTML pages (excluding 404.html and the unpublished blog template) so social OG images show the visible shared desktop navigation. The capture uses the actual top-of-page 1200×630 viewport rather than padding the H1 container; this also preserves overlapping case-study previews and avoids artificial dark fill. Updated image metadata only; existing SEO and social descriptions were preserved.
+
+- **about.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/about-hero-og.png (90006 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **blog/ecommerce-website-cost-nigeria-2026/index.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/blog-ecommerce-website-cost-nigeria-2026-hero-og.png (86571 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **blog/how-much-does-a-website-cost-in-nigeria-2026/index.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/blog-how-much-does-a-website-cost-in-nigeria-2026-hero-og.png (90136 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **blog/how-to-choose-website-developer-nigeria-2026/index.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/blog-how-to-choose-website-developer-nigeria-2026-hero-og.png (105301 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **blog/how-to-get-more-inquiries-from-google-ibadan/index.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/blog-how-to-get-more-inquiries-from-google-ibadan-hero-og.png (122764 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **blog/index.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/blog-hero-og.png (62991 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **blog/mobile-app-development-cost-nigeria-2027/index.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/blog-mobile-app-development-cost-nigeria-2027-hero-og.png (77014 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **blog/professional-business-website-nigeria/index.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/blog-professional-business-website-nigeria-hero-og.png (78620 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **blog/signs-your-business-needs-a-website-2026/index.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/blog-signs-your-business-needs-a-website-2026-hero-og.png (100569 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **blog/top-web-designers-in-nigeria-2026/index.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/blog-top-web-designers-in-nigeria-2026-hero-og.png (80591 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **blog/top-website-designers-in-ibadan/index.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/blog-top-website-designers-in-ibadan-hero-og.png (87254 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **blog/website-design-cost-ibadan/index.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/blog-website-design-cost-ibadan-hero-og.png (149294 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **blog/website-redesign-signs-nigeria-2026/index.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/blog-website-redesign-signs-nigeria-2026-hero-og.png (103733 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **blog/work-with-nigerian-web-studio-from-abroad/index.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/blog-work-with-nigerian-web-studio-from-abroad-hero-og.png (80755 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **book-consultation.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/book-consultation-hero-og.png (232891 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **contact.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/contact-hero-og.png (66500 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **index.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/homepage-hero-og.png (119757 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **pricing.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/pricing-hero-og.png (67732 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **privacy-policy.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/privacy-policy-hero-og.png (179789 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **service/business-website-design-in-nigeria.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/service-business-website-design-in-nigeria-hero-og.png (105189 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **service/ecommerce-website-development-nigeria.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/service-ecommerce-website-development-nigeria-hero-og.png (231123 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **service/graphic-design.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/service-graphic-design-hero-og.png (72510 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **service/seo-ai-search-optimization.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/service-seo-ai-search-optimization-hero-og.png (77744 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **service/service.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/service-service-hero-og.png (81034 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **service/ui-ux-design.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/service-ui-ux-design-hero-og.png (99280 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **service/website-development.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/service-website-development-hero-og.png (281605 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **service/website-redesign-ibadan.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/service-website-redesign-ibadan-hero-og.png (239706 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **service/wordpress-website-development-ibadan.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/service-wordpress-website-development-ibadan-hero-og.png (234833 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **terms-of-service.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/terms-of-service-hero-og.png (185466 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **website-developer-abeokuta.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/website-developer-abeokuta-hero-og.png (232993 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **website-developer-abuja.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/website-developer-abuja-hero-og.png (228668 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **website-developer-benin-city.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/website-developer-benin-city-hero-og.png (232475 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **website-developer-bodija.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/website-developer-bodija-hero-og.png (248809 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **website-developer-challenge.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/website-developer-challenge-hero-og.png (246398 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **website-developer-dugbe.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/website-developer-dugbe-hero-og.png (245412 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **website-developer-enugu.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/website-developer-enugu-hero-og.png (230336 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **website-developer-ibadan.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/website-developer-ibadan-hero-og.png (235763 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **website-developer-iseyin.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/website-developer-iseyin-hero-og.png (246334 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **website-developer-iwo-road.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/website-developer-iwo-road-hero-og.png (247105 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **website-developer-lagos.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/website-developer-lagos-hero-og.png (236895 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **website-developer-mokola.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/website-developer-mokola-hero-og.png (246042 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **website-developer-nigeria.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/website-developer-nigeria-hero-og.png (215456 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **website-developer-ogbomoso.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/website-developer-ogbomoso-hero-og.png (248730 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **website-developer-port-harcourt.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/website-developer-port-harcourt-hero-og.png (231474 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **work.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/work-hero-og.png (72784 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **work/Nexus-Construction.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/work-nexus-construction-hero-og.png (115206 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **work/cavell-suites.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/work-cavell-suites-hero-og.png (81183 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **work/cedar-grove-academy.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/work-cedar-grove-academy-hero-og.png (83507 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **work/ewa-fashion.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/work-ewa-fashion-hero-og.png (85825 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **work/idera-estate.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/work-idera-estate-hero-og.png (81843 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **work/itan-kitchen.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/work-itan-kitchen-hero-og.png (87316 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **work/lumina-estates.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/work-lumina-estates-hero-og.png (89574 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **work/skincare-website.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/work-skincare-website-hero-og.png (83244 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **work/trackpoint.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/work-trackpoint-hero-og.png (84648 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+- **work/vanguard-logistics.html** — captured the top 1200×630 viewport with the visible desktop navigation; saved assets/images/social/work-vanguard-logistics-hero-og.png (92892 bytes). Updated the Open Graph/Twitter image metadata and alt text only; SEO and social descriptions were preserved.
+
+Navigation-inclusive recapture result: 55/55 public pages refreshed; 0 failures; 1 visible-image decode warnings. Existing page descriptions were preserved.
+
+
+### 17 December 2026 — Final OG image QA
+
+Validation passed for all 55 current public HTML pages: each page has a unique, existing 1200×630 PNG in `assets/images/social/`; Open Graph and Twitter image URLs and alt text agree; navigation is described in the alt text; and image dimensions, PNG type and large-card metadata are present. The per-page refresh also verified that SEO and social description text was unchanged. The browser run logged one image-decode warning on `work.html`; visual review of its captured hero OG image confirmed the visible frame is intact and contains no broken-image placeholder. No deployment was performed.
+
+
+### 17 December 2026 — Pre-commit cleanup
+
+Removed extra trailing blank lines from `index.html` and `service/business-website-design-in-nigeria.html` after the staged whitespace check; no page content changed.

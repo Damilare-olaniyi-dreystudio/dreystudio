@@ -1,0 +1,30 @@
+.wp-page { --wp-line:#e5dfeb; }
+.wp-page .wd-hero { text-align:center; }
+.wp-page .wd-hero h1 { max-width:980px; text-wrap:balance; }
+.wp-page .wp-icon-tile { display:grid; width:54px; height:54px; flex:0 0 54px; place-items:center; border-radius:14px; background:var(--wd-purple); color:#fff; }
+.wp-page .wp-icon-tile svg { display:block; width:25px; height:25px; stroke-width:1.65; }
+.wp-page .ecom-value-card>.wp-icon-tile { width:54px; height:54px; border:0; border-radius:14px; background:var(--wd-purple); color:#fff; }
+.wp-page .ecom-value-card h3 { margin-top:18px; }
+.wp-page .ecom-feature-card>.wp-icon-tile { margin-bottom:18px; }
+.wp-page .ecom-feature-card h3 { margin-top:0; }
+.wp-page .wp-choice-panel { display:grid; grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr); gap:clamp(28px,5vw,64px); align-items:start; padding:clamp(27px,5vw,54px); border:1px solid #dfd2f3; border-radius:25px; background:linear-gradient(125deg,#fff 0%,#fff 60%,#f6f1ff 100%); box-shadow:0 18px 44px rgba(21,18,26,.045); }
+.wp-page .wp-choice-intro h2 { margin:12px 0 0; color:var(--wd-ink); font-size:clamp(2rem,3.8vw,3rem); font-weight:750; line-height:1.08; letter-spacing:-.06em; }
+.wp-page .wp-choice-intro>p { margin:15px 0 0; color:var(--wd-muted); font-size:.94rem; line-height:1.75; }
+.wp-page .wp-choice-columns { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0; border:1px solid var(--wp-line); border-radius:16px; overflow:hidden; background:#fff; }
+.wp-page .wp-choice-columns article { min-width:0; padding:22px; }
+.wp-page .wp-choice-columns article+article { border-left:1px solid var(--wp-line); }
+.wp-page .wp-choice-columns h3 { margin:0; color:var(--wd-ink); font-size:1rem; font-weight:750; line-height:1.35; }
+.wp-page .wp-choice-columns .wp-icon-tile { margin-bottom:17px; }
+.wp-page .wp-choice-columns ul { display:grid; gap:12px; margin:16px 0 0; padding:0; list-style:none; }
+.wp-page .wp-choice-columns li { position:relative; padding-left:19px; color:#514a58; font-size:.84rem; line-height:1.65; }
+.wp-page .wp-choice-columns li::before { position:absolute; top:.67em; left:0; width:7px; height:7px; border-radius:50%; background:var(--wd-purple); content:""; }
+.wp-page .wp-choice-note { grid-column:2; margin:-40px 0 0; color:var(--wd-muted); font-size:.83rem; line-height:1.65; }
+.wp-page .wp-scope-summary { min-height:0; gap:12px; padding:15px; border-color:#e1d7f0; background:linear-gradient(145deg,#fff 0%,#f7f3ff 100%); }
+.wp-page .wp-scope-art { display:block; width:100%; height:auto; border:1px solid #ece6f3; border-radius:13px; background:#f4efff; }
+.wp-page .wp-scope-caption>span { color:var(--wd-purple-dark); font-size:.65rem; font-weight:800; letter-spacing:.12em; text-transform:uppercase; }
+.wp-page .wp-scope-caption p { margin:4px 0 0; color:var(--wd-ink); font-size:.88rem; font-weight:650; line-height:1.45; }
+.wp-page .wp-process-section .ecom-process-item { list-style:none; }
+.wp-page .wp-process-section .ecom-process-marker { font-size:.62rem; font-weight:800; }
+.wp-page .ecom-faq-section { margin-top:0; }
+@media(max-width:900px) { .wp-page .wp-choice-panel { grid-template-columns:1fr; gap:25px; } .wp-page .wp-choice-note { grid-column:1; margin:-10px 0 0; } }
+@media(max-width:640px) { .wp-page .wp-choice-panel { gap:21px; padding:23px 19px; border-radius:22px; } .wp-page .wp-choice-columns { grid-template-columns:1fr; } .wp-page .wp-choice-columns article+article { border-top:1px solid var(--wp-line); border-left:0; } .wp-page .wp-choice-columns article { padding:19px; } .wp-page .wp-choice-note { margin:-8px 0 0; } }

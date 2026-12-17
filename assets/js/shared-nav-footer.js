@@ -66,6 +66,8 @@ class="absolute left-0 w-64 rounded-lg bg-background dark:bg-background border b
       >
         <a class="block px-5 py-3 font-label-caps text-label-caps text-on-surface-variant border-b-2 border-transparent hover:bg-surface-container hover:text-primary hover:border-primary transition-colors" href="/service/service.html" role="menuitem">All Services</a>
         <a class="block px-5 py-3 font-label-caps text-label-caps text-on-surface-variant border-b-2 border-transparent hover:bg-surface-container hover:text-primary hover:border-primary transition-colors" href="/service/website-development" role="menuitem">Website Development</a>
+        <a class="block px-5 py-3 font-label-caps text-label-caps text-on-surface-variant border-b-2 border-transparent hover:bg-surface-container hover:text-primary hover:border-primary transition-colors" href="/service/wordpress-website-development-ibadan" role="menuitem">WordPress Development</a>
+        <a class="block px-5 py-3 font-label-caps text-label-caps text-on-surface-variant border-b-2 border-transparent hover:bg-surface-container hover:text-primary hover:border-primary transition-colors" href="/service/website-redesign-ibadan" role="menuitem">Website Redesign</a>
 <a class="block px-5 py-3 font-label-caps text-label-caps text-on-surface-variant border-b-2 border-transparent hover:bg-surface-container hover:text-primary hover:border-primary transition-colors" href="/service/ui-ux-design" role="menuitem">UI/UX Design</a>
         <a class="block px-5 py-3 font-label-caps text-label-caps text-on-surface-variant border-b-2 border-transparent hover:bg-surface-container hover:text-primary hover:border-primary transition-colors" href="/service/graphic-design" role="menuitem">Graphic Design</a>
         <a class="block px-5 py-3 font-label-caps text-label-caps text-on-surface-variant border-b-2 border-transparent hover:bg-surface-container hover:text-primary hover:border-primary transition-colors" href="/service/seo-ai-search-optimization" role="menuitem">SEO &amp; AI Search Optimization</a>
@@ -146,6 +148,8 @@ class="mobile-services-toggle"
           <div class="mobile-services-menu-inner"><div class="mobile-services-menu-links">
             <a class="mobile-service-link" href="/service/service.html">All Services</a>
             <a class="mobile-service-link" href="/service/website-development">Website Development</a>
+            <a class="mobile-service-link" href="/service/wordpress-website-development-ibadan">WordPress Development</a>
+            <a class="mobile-service-link" href="/service/website-redesign-ibadan">Website Redesign</a>
             <a class="mobile-service-link" href="/service/ui-ux-design">UI/UX Design</a>
             <a class="mobile-service-link" href="/service/graphic-design">Graphic Design</a>
             <a class="mobile-service-link" href="/service/seo-ai-search-optimization">SEO &amp; AI Search Optimization</a>
@@ -229,7 +233,8 @@ class="mobile-services-toggle"
           <li><a class="text-on-surface-variant hover:text-primary transition-colors" href="/service/ui-ux-design">UI/UX Design</a></li>
           <li><a class="text-on-surface-variant hover:text-primary transition-colors" href="/service/graphic-design">Graphic Design</a></li>
           <li><a class="text-on-surface-variant hover:text-primary transition-colors" href="/service/seo-ai-search-optimization">SEO</a></li>
-          <li><a class="text-on-surface-variant hover:text-primary transition-colors" href="/service/website-development">WordPress Development</a></li>
+          <li><a class="text-on-surface-variant hover:text-primary transition-colors" href="/service/wordpress-website-development-ibadan">WordPress Development</a></li>
+          <li><a class="text-on-surface-variant hover:text-primary transition-colors" href="/service/website-redesign-ibadan">Website Redesign</a></li>
         </ul>
       </div>
 

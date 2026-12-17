@@ -1,0 +1,17 @@
+.redesign-page .redesign-work-section { border-bottom:0; }
+.redesign-page .redesign-icon-tile { display:grid; width:54px; height:54px; flex:0 0 54px; place-items:center; border:0; border-radius:14px; background:var(--wd-purple); color:#fff; }
+.redesign-page .redesign-icon-tile svg { display:block; width:25px; height:25px; stroke-width:1.65; }
+.redesign-page .ecom-value-card>.redesign-icon-tile { width:54px; height:54px; border:0; border-radius:14px; background:var(--wd-purple); color:#fff; }
+.redesign-page .ecom-value-card h3 { margin-top:18px; }
+.redesign-page .ecom-feature-card>.redesign-icon-tile { margin-bottom:18px; }
+.redesign-page .ecom-feature-card h3 { margin-top:0; }
+.redesign-page .redesign-value-grid .ecom-value-card { min-height:210px; }
+.redesign-page .redesign-value-grid .ecom-value-card h3 { max-width:280px; }
+.redesign-page .redesign-features .ecom-feature-card { min-height:190px; }
+.redesign-page .redesign-work-section .ecom-project-card { box-shadow:0 12px 30px rgba(21,18,26,.045); }
+.redesign-page .redesign-process-section .ecom-process-item { list-style:none; }
+.redesign-page .redesign-scope-summary { min-height:0; gap:12px; padding:15px; border-color:#e1d7f0; background:linear-gradient(145deg,#fff 0%,#f7f3ff 100%); }
+.redesign-page .redesign-scope-art { display:block; width:100%; height:auto; border:1px solid #ece6f3; border-radius:13px; background:#f4efff; }
+.redesign-page .redesign-scope-caption>span { color:var(--wd-purple-dark); font-size:.65rem; font-weight:800; letter-spacing:.12em; text-transform:uppercase; }
+.redesign-page .redesign-scope-caption p { margin:4px 0 0; color:var(--wd-ink); font-size:.88rem; font-weight:650; line-height:1.45; }
+@media(max-width:720px) { .redesign-page .redesign-value-grid .ecom-value-card,.redesign-page .redesign-features .ecom-feature-card { min-height:0; } }
