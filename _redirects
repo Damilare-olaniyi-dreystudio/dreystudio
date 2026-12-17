@@ -22,6 +22,7 @@ http://dreystudio.ng/*  https://dreystudio.ng/:splat  301!
 /service/wordpress-website-development-ibadan.html  /service/wordpress-website-development-ibadan  301!
 /service/school-website-development-nigeria.html  /service/school-website-development-nigeria  301!
 /service/real-estate-website-development-nigeria.html  /service/real-estate-website-development-nigeria  301!
+/service/restaurant-website-development-nigeria.html  /service/restaurant-website-development-nigeria  301!
 /service/website-redesign-ibadan.html  /service/website-redesign-ibadan  301!
 /service/ui-ux-design.html  /service/ui-ux-design  301!
 /service/graphic-design.html  /service/graphic-design  301!
@@ -50,6 +51,7 @@ http://dreystudio.ng/*  https://dreystudio.ng/:splat  301!
 /service/wordpress-website-development-ibadan  /service/wordpress-website-development-ibadan.html  200
 /service/school-website-development-nigeria  /service/school-website-development-nigeria.html  200
 /service/real-estate-website-development-nigeria  /service/real-estate-website-development-nigeria.html  200
+/service/restaurant-website-development-nigeria  /service/restaurant-website-development-nigeria.html  200
 /service/website-redesign-ibadan  /service/website-redesign-ibadan.html  200
 /service/ui-ux-design  /service/ui-ux-design.html  200
 /service/graphic-design  /service/graphic-design.html  200

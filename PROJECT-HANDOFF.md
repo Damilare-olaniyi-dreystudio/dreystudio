@@ -960,6 +960,10 @@ The school page is a local draft; get Drey's explicit approval before publishing
 
 Added `/service/real-estate-website-development-nigeria` with the light service-page system, direct headings, purple Lucide icon cards, actual IDERA Estate and Lumina Estates site screenshots, a nine-step build process, pricing guidance, FAQs and the shared ending. Registered the route in Firebase, `_redirects`, the sitemap, services directory and desktop/mobile/footer navigation. Keep listing search, content management and viewing requests tied to the agreed project scope; do not claim measured business results.
 
+### 17 December 2026 — Restaurant website service page
+
+Added `/service/restaurant-website-development-nigeria` with the established light service-page style, direct headings, Drey-purple Lucide icon cards, actual Ìtàn Kitchen website screenshots, a nine-step restaurant website process, pricing guidance, restaurant-specific FAQs and the shared ending. Registered the route in Firebase, `_redirects`, the sitemap, services directory and desktop/mobile/footer navigation. Keep online ordering and payment integrations tied to agreed scope; use Ìtàn Kitchen as project proof without inventing performance results.
+
 ### Icon rule for future service pages
 
 Use the Drey-purple Lucide outline tile style on service, feature, benefit and scope cards when a meaningful icon improves scanning. Do not use decorative numbers on these cards. Keep numbers for genuinely ordered processes, timelines and steps.
