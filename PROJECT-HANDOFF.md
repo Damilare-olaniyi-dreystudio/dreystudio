@@ -929,3 +929,13 @@ Removed extra trailing blank lines from `index.html` and `service/business-websi
 ### 17 December 2026 — Review of remaining local changes
 
 Kept the validated Phase 2 location-card icon rollout (six service-card icons per location page, nine on Ibadan), the required location spacing stylesheet and the blog-template shared-navigation cache-version update. Restored the master specification and existing helper scripts. Included removal of obsolete `.bak` and `.sessionbak` snapshots as repository housekeeping. Local research notes, OG capture helpers/samples, and skill-package artifacts remain workspace-only and are not part of the website commit.
+
+### 17 December 2026 — School website service page
+
+Added `/service/school-website-development-nigeria` with the established light service-page system. The page covers school information pages, admissions enquiries, optional portal features, the verified Cedar Grove Academy project, a nine-step process, school-specific FAQs, pricing guidance and the shared site ending. It is registered in Firebase routing, `_redirects`, the sitemap, services directory and shared desktop/mobile/footer navigation. Do not describe portal, payment or student-record functions as included by default; scope them separately. Use Cedar Grove as factual project proof without inventing performance outcomes.
+
+The school page is a local draft; get Drey's explicit approval before publishing it.
+
+### Icon rule for future service pages
+
+Use the Drey-purple Lucide outline tile style on service, feature, benefit and scope cards when a meaningful icon improves scanning. Do not use decorative numbers on these cards. Keep numbers for genuinely ordered processes, timelines and steps.
