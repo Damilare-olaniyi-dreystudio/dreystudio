@@ -1,5 +1,15 @@
 ## Persistent UI and content rules (25 November 2026)
 
+### 17 December 2026 — E-commerce features and nine-step process
+
+Expanded `/service/ecommerce-website-development-nigeria.html` with six e-commerce feature cards and rebuilt its former four-card process as a nine-step vertical timeline following the homepage process layout. Keep future e-commerce page edits aligned with this hierarchy: store-specific features, then the numbered process with two relevant local process visuals per step. Describe advanced delivery, account, reporting and follow-up functions as part of the agreed project scope; the ₦350,000 package remains limited to its published inclusions.
+
+### 16 December 2026 — E-commerce service page FAQ and section UI refinement
+
+Refined `/service/ecommerce-website-development-nigeria.html` after comparing its service-page hierarchy with the Website Developer Tech e-commerce reference. The FAQ is now a full-width white section with a small clear label, stronger readable heading, separated white accordion cards, compact brand-purple plus/minus controls, and high-contrast answers. The existing ten FAQs and their visible/schema answers remain aligned; only one answer opens at a time.
+
+Improved the store-scope section as a unified two-column panel with quiet dividers and the four agreed scope areas, and added a subtle connector through the four process markers on desktop. The shared navigation script now respects `data-no-sitewide-cta`, used on this page's pricing and FAQ sections so it does not mistake incidental consultation or WhatsApp links for a page-ending CTA and darken the FAQ. The shared ending remains the real final CTA. Keep the published E-commerce starting package at ₦350,000 and the Ibadan base/remote service wording accurate.
+
 ### 16 December 2026 — Confirmed business location and contact wording
 
 - Describe Drey Studio as based in Ibadan, Nigeria, and working remotely with businesses across Nigeria and internationally. Do not use Adegbayi as a public location. Use the verified public phone `+234 901 973 5169` and email `hello@dreystudio.ng` consistently. Calls can be scheduled through the consultation booking page.
@@ -21,6 +31,7 @@
 The site root uses Firebase Hosting with `public: "."`. Keep `robots.txt` and `llms.txt` at the repository root so they are served at `/robots.txt` and `/llms.txt`. The current robots file allows Googlebot and named AI crawlers, preserves the `/blog/_template/` restriction, and references `https://dreystudio.ng/sitemap.xml`. The existing `llms.txt` summarizes the studio, key pages, discovery documentation and verified contact channels; update it only when repository facts or routes change. The homepage contains JSON-LD for ProfessionalService, Organization and FAQPage. Keep Organization details aligned with verified repository facts and the existing social profile URLs; do not invent company facts.
 
 - Use clear, direct headings visitors understand on first read. Avoid jargon, technical phrasing and long or ambiguous section titles.
+- On service pages, use literal section headings that name the service or content directly. Avoid metaphorical process headings such as “From product list to launch”; name the service and number of steps instead, such as “How We Build Ecommerce Websites: Our 9-Step Process.”
 - Case-study hero headlines must be short, specific to the client’s business and distinct across projects. State the business problem solved or value delivered; avoid generic “X, Made Clear” or “X, Easier to…” patterns, formulaic “How we built…” titles and generic “website built for…” headlines. Name Drey Studio when it makes the result clearer. Keep outcome sections focused on business value such as discoverability, enquiries, booking/revenue opportunity and customer confidence, separate from a list of site features. Never invent performance figures or claim measured results without evidence. Keep mobile hero H1s concise enough to fit in two or three lines.
 - Case-study business-outcome headings should be specific to the client and the problem or value the website addresses. Use clear, confident language, vary the phrasing between projects and avoid generic or jargon-heavy titles.
 - Use consistent pill-shaped CTA buttons; never put an arrow before any button label.

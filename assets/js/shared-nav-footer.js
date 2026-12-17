@@ -569,6 +569,7 @@ function initFaqAccordion() {
 
     const sections = [...document.querySelectorAll('main section')];
     const candidates = sections.filter((section) => {
+      if (section.hasAttribute('data-no-sitewide-cta')) return false;
       const text = section.textContent.toLowerCase();
       const hasCtaLink = [...section.querySelectorAll('a[href]')].some((link) => {
         const href = link.getAttribute('href') || '';
