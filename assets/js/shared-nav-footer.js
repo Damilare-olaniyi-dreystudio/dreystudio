@@ -71,6 +71,7 @@ class="absolute left-0 w-64 rounded-lg bg-background dark:bg-background border b
         <a class="block px-5 py-3 font-label-caps text-label-caps text-on-surface-variant border-b-2 border-transparent hover:bg-surface-container hover:text-primary hover:border-primary transition-colors" href="/service/school-website-development-nigeria" role="menuitem">School Websites</a>
         <a class="block px-5 py-3 font-label-caps text-label-caps text-on-surface-variant border-b-2 border-transparent hover:bg-surface-container hover:text-primary hover:border-primary transition-colors" href="/service/real-estate-website-development-nigeria" role="menuitem">Real Estate Websites</a>
         <a class="block px-5 py-3 font-label-caps text-label-caps text-on-surface-variant border-b-2 border-transparent hover:bg-surface-container hover:text-primary hover:border-primary transition-colors" href="/service/restaurant-website-development-nigeria" role="menuitem">Restaurant Websites</a>
+        <a class="block px-5 py-3 font-label-caps text-label-caps text-on-surface-variant border-b-2 border-transparent hover:bg-surface-container hover:text-primary hover:border-primary transition-colors" href="/service/web-application-development-nigeria" role="menuitem">Web Applications</a>
 <a class="block px-5 py-3 font-label-caps text-label-caps text-on-surface-variant border-b-2 border-transparent hover:bg-surface-container hover:text-primary hover:border-primary transition-colors" href="/service/ui-ux-design" role="menuitem">UI/UX Design</a>
         <a class="block px-5 py-3 font-label-caps text-label-caps text-on-surface-variant border-b-2 border-transparent hover:bg-surface-container hover:text-primary hover:border-primary transition-colors" href="/service/graphic-design" role="menuitem">Graphic Design</a>
         <a class="block px-5 py-3 font-label-caps text-label-caps text-on-surface-variant border-b-2 border-transparent hover:bg-surface-container hover:text-primary hover:border-primary transition-colors" href="/service/seo-ai-search-optimization" role="menuitem">SEO &amp; AI Search Optimization</a>
@@ -156,6 +157,7 @@ class="mobile-services-toggle"
             <a class="mobile-service-link" href="/service/school-website-development-nigeria">School Websites</a>
             <a class="mobile-service-link" href="/service/real-estate-website-development-nigeria">Real Estate Websites</a>
             <a class="mobile-service-link" href="/service/restaurant-website-development-nigeria">Restaurant Websites</a>
+            <a class="mobile-service-link" href="/service/web-application-development-nigeria">Web Applications</a>
             <a class="mobile-service-link" href="/service/ui-ux-design">UI/UX Design</a>
             <a class="mobile-service-link" href="/service/graphic-design">Graphic Design</a>
             <a class="mobile-service-link" href="/service/seo-ai-search-optimization">SEO &amp; AI Search Optimization</a>
@@ -266,7 +268,7 @@ class="mobile-services-toggle"
     <div class="px-margin-mobile md:px-margin-desktop pb-stack-sm flex flex-col md:flex-row gap-stack-sm md:gap-0 items-start md:items-center justify-between">
       <p class="text-on-surface-variant font-body-md opacity-70">© 2026 Drey Studio. All Rights Reserved.</p>
       <nav aria-label="Legal links">
-        <ul class="flex flex-wrap gap-x-10 gap-y-2">
+        <ul class="flex flex-wrap gap-y-2" style="column-gap: 32px; row-gap: 10px;">
           <li><a class="text-on-surface-variant hover:text-primary transition-colors" href="/privacy-policy">Privacy Policy</a></li>
           <li><a class="text-on-surface-variant hover:text-primary transition-colors" href="/terms-of-service">Terms of Service</a></li>
         </ul>
