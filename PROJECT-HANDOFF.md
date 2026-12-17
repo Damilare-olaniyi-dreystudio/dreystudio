@@ -14,7 +14,11 @@ Started the wider card-icon rollout after the user resumed it. Replaced numbered
 
 ### 17 December 2026 — Outline icon rollout, Phase 2
 
-Replaced the service-card numbers on all 15 location pages with matching Lucide outline icons: nine cards on Ibadan and six on each other city/region page. Reused the shared 54px Drey-purple tile and added location-specific heading spacing. Preserved every numbered nine-step process. Next: review the 10 case studies and add icons only where project-priority cards use decorative numbers.
+Replaced the service-card numbers on all 15 location pages with matching Lucide outline icons: nine cards on Ibadan and six on each other city/region page. Reused the shared 54px Drey-purple tile and added location-specific heading spacing. Preserved every numbered nine-step process.
+
+### 17 December 2026 — Outline icon rollout, Phase 3
+
+Replaced the three project-priority numbers on each of the 10 case studies with relevant Lucide outline icons (30 cards total), reusing the shared Drey-purple tile. Preserved numbered build breakdowns and gallery captions. The 31-page icon rollout is complete; keep the same treatment for future cards only when an icon adds meaning, and retain ordered process numbers.
 
 ### 17 December 2026 — Service-card icon treatment
 
