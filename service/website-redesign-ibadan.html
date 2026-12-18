@@ -142,7 +142,7 @@
   <div id="site-ending" data-omit-faq></div>
   <div id="site-footer"></div>
   <script defer src="/assets/js/shared-ending.js?v=7"></script>
-  <script defer src="/assets/js/shared-nav-footer.js?v=23"></script>
+  <script defer src="/assets/js/shared-nav-footer.js?v=24"></script>
   <script>
     (function(){function renderRedesignIcons(){if(window.lucide&&window.lucide.createIcons){window.lucide.createIcons({icons:window.lucide});}}if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',renderRedesignIcons,{once:true});}else{renderRedesignIcons();}window.addEventListener('load',renderRedesignIcons,{once:true});})();
     document.querySelectorAll('[data-redesign-faq] .wd-faq-question').forEach(function(button){button.addEventListener('click',function(){var open=this.getAttribute('aria-expanded')==='true';document.querySelectorAll('[data-redesign-faq] .wd-faq-question').forEach(function(other){other.setAttribute('aria-expanded','false');document.getElementById(other.getAttribute('aria-controls')).hidden=true;other.querySelector('.wd-faq-icon').textContent='+';});if(!open){this.setAttribute('aria-expanded','true');document.getElementById(this.getAttribute('aria-controls')).hidden=false;this.querySelector('.wd-faq-icon').textContent='−';}});});
