@@ -967,3 +967,7 @@ Added `/service/restaurant-website-development-nigeria` with the established lig
 ### Icon rule for future service pages
 
 Use the Drey-purple Lucide outline tile style on service, feature, benefit and scope cards when a meaningful icon improves scanning. Do not use decorative numbers on these cards. Keep numbers for genuinely ordered processes, timelines and steps.
+
+### 18 December 2026 — Step 8 Ibadan articles published
+
+Published `/blog/website-development-timeline-ibadan/` and `/blog/wordpress-vs-custom-website-ibadan/` after Drey approved the drafts and supplied cover images. Removed `noindex, nofollow`, added both articles to the Costs and Planning topic links and Latest Articles cards, and added canonical URLs and optimized cover images to `sitemap.xml`. Both pages use the established light blog layout, BlogPosting/BreadcrumbList/FAQ structured data, related article cards and the project enquiry form. Keep the timeline article free of a fixed duration claim until Drey confirms one. The Step 8 prompt-by-prompt work is complete; submit/monitor indexing during Step 10 rather than promising immediate Google inclusion.
