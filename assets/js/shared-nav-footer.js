@@ -72,6 +72,7 @@ class="absolute left-0 w-64 rounded-lg bg-background dark:bg-background border b
         <a class="block px-5 py-3 font-label-caps text-label-caps text-on-surface-variant border-b-2 border-transparent hover:bg-surface-container hover:text-primary hover:border-primary transition-colors" href="/service/real-estate-website-development-nigeria" role="menuitem">Real Estate Websites</a>
         <a class="block px-5 py-3 font-label-caps text-label-caps text-on-surface-variant border-b-2 border-transparent hover:bg-surface-container hover:text-primary hover:border-primary transition-colors" href="/service/restaurant-website-development-nigeria" role="menuitem">Restaurant Websites</a>
         <a class="block px-5 py-3 font-label-caps text-label-caps text-on-surface-variant border-b-2 border-transparent hover:bg-surface-container hover:text-primary hover:border-primary transition-colors" href="/service/web-application-development-nigeria" role="menuitem">Web Applications</a>
+        <a class="block px-5 py-3 font-label-caps text-label-caps text-on-surface-variant border-b-2 border-transparent hover:bg-surface-container hover:text-primary hover:border-primary transition-colors" href="/service/landing-page-development-nigeria" role="menuitem">Landing Pages</a>
 <a class="block px-5 py-3 font-label-caps text-label-caps text-on-surface-variant border-b-2 border-transparent hover:bg-surface-container hover:text-primary hover:border-primary transition-colors" href="/service/ui-ux-design" role="menuitem">UI/UX Design</a>
         <a class="block px-5 py-3 font-label-caps text-label-caps text-on-surface-variant border-b-2 border-transparent hover:bg-surface-container hover:text-primary hover:border-primary transition-colors" href="/service/graphic-design" role="menuitem">Graphic Design</a>
         <a class="block px-5 py-3 font-label-caps text-label-caps text-on-surface-variant border-b-2 border-transparent hover:bg-surface-container hover:text-primary hover:border-primary transition-colors" href="/service/seo-ai-search-optimization" role="menuitem">SEO &amp; AI Search Optimization</a>
@@ -158,6 +159,7 @@ class="mobile-services-toggle"
             <a class="mobile-service-link" href="/service/real-estate-website-development-nigeria">Real Estate Websites</a>
             <a class="mobile-service-link" href="/service/restaurant-website-development-nigeria">Restaurant Websites</a>
             <a class="mobile-service-link" href="/service/web-application-development-nigeria">Web Applications</a>
+            <a class="mobile-service-link" href="/service/landing-page-development-nigeria">Landing Pages</a>
             <a class="mobile-service-link" href="/service/ui-ux-design">UI/UX Design</a>
             <a class="mobile-service-link" href="/service/graphic-design">Graphic Design</a>
             <a class="mobile-service-link" href="/service/seo-ai-search-optimization">SEO &amp; AI Search Optimization</a>
