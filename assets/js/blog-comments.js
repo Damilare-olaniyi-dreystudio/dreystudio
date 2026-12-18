@@ -30,17 +30,25 @@ function appendField(form, labelText, input, required) {
 }
 
 function buildCommentSection(articleId, articleTitle) {
-  const section = makeElement('section', 'blog-comments');
+  const section = makeElement('div', 'blog-comments');
   section.id = 'comments';
-  section.setAttribute('aria-labelledby', 'blog-comments-title');
   section.dataset.articleId = articleId;
 
-  const title = makeElement('h2', '', 'Leave a Reply');
-  title.id = 'blog-comments-title';
+  const published = makeElement('section', 'blog-comments-published');
+  published.setAttribute('aria-labelledby', 'blog-comments-title');
+  const commentsTitle = makeElement('h2', '', 'Comments');
+  commentsTitle.id = 'blog-comments-title';
   const intro = makeElement('p', 'blog-comments-intro', 'Your email address will not be published. Required fields are marked * . Comments appear after review.');
   const list = makeElement('div', 'blog-comments-list');
   list.setAttribute('aria-live', 'polite');
   list.append(makeElement('p', 'blog-comments-empty', 'Loading comments…'));
+  published.append(commentsTitle, list);
+
+  const reply = makeElement('section', 'blog-comment-reply');
+  reply.setAttribute('aria-labelledby', 'blog-comment-reply-title');
+  const replyTitle = makeElement('h2', '', 'Leave a Reply');
+  replyTitle.id = 'blog-comment-reply-title';
+  reply.append(replyTitle, intro);
 
   const form = makeElement('form', 'blog-comment-form');
   form.noValidate = true;
@@ -102,7 +110,8 @@ function buildCommentSection(articleId, articleTitle) {
   status.setAttribute('role', 'status');
   status.setAttribute('aria-live', 'polite');
   form.append(status);
-  section.append(title, intro, list, form);
+  reply.append(form);
+  section.append(published, reply);
 
   return { section, form, list, status, submit, fields: { comment, name, email, website, save, honeypot } };
 }

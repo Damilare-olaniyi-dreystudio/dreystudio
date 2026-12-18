@@ -2,6 +2,10 @@
 .blog-comments h2 { margin-top: 12px; color: #f4eef8; font: 650 clamp(2rem, 3vw, 2.75rem)/1.2 Inter, sans-serif; letter-spacing: -.035em; }
 .blog-comments-intro { max-width: 680px; margin-top: 14px; color: #ccc3d5; line-height: 1.65; }
 .blog-comments-list { display: grid; gap: 14px; margin: 28px 0 44px; }
+.blog-comment-reply { margin-top: 30px; padding-top: 30px; border-top: 1px solid #4a4453; }
+.blog-comment-reply h2 { margin-top: 0; }
+.blog-article-light .blog-comment-reply { border-top-color: var(--article-line); }
+.blog-article-light .blog-comment-reply h2 { margin-top: 0; }
 .blog-comment-item { padding: 20px 22px; border: 1px solid #4a4453; border-radius: 8px; background: #1d1a22; }
 .blog-comment-item__meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 12px; margin-bottom: 10px; color: #958e9f; font-size: 13px; }
 .blog-comment-item__name { color: #f4eef8; font-weight: 650; }
