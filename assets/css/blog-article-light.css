@@ -805,3 +805,67 @@ body.blog-article-light.blog-ibadan-designers .blog-faq details p {
   body.blog-article-light.blog-ibadan-designers .blog-faq summary::after { flex-basis: auto; width: auto; height: auto; font-size: 24px; }
   body.blog-article-light.blog-ibadan-designers .blog-faq details p { padding: 0 16px 17px; }
 }
+
+/* Comparison tables used by the newer local guides. Keep text cells wrapping;
+   price-table nowrap rules are intentionally not applied to these tables. */
+.blog-article-light .blog-comparison-table-wrap {
+  width: 100%;
+  max-width: 100%;
+  margin: 20px 0 34px;
+  overflow-x: auto;
+  border: 1px solid #e2e4eb;
+  border-radius: 14px;
+  background: #fff;
+}
+.blog-article-light .blog-comparison-table {
+  width: 100%;
+  min-width: 0;
+  table-layout: fixed;
+  border-collapse: collapse;
+  color: #34323b;
+  font-size: 15px;
+  line-height: 1.55;
+}
+.blog-article-light .blog-comparison-table th,
+.blog-article-light .blog-comparison-table td {
+  padding: 15px 16px;
+  border-bottom: 1px solid #e8e9ef;
+  text-align: left;
+  vertical-align: top;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.blog-article-light .blog-comparison-table thead th {
+  background: #f3f5fb;
+  color: #252432;
+  font-size: 13px;
+  font-weight: 750;
+}
+.blog-article-light .blog-comparison-table tbody th[scope="row"] {
+  min-width: 0;
+  background: #fff;
+  color: #252432;
+  font-weight: 700;
+}
+.blog-article-light .blog-comparison-table tbody td { background: #fff; color: #393642; }
+.blog-article-light .blog-comparison-table tbody tr:last-child th,
+.blog-article-light .blog-comparison-table tbody tr:last-child td { border-bottom: 0; }
+.blog-article-light .blog-comparison-table thead th:first-child { width: 22%; }
+.blog-article-light .blog-comparison-table thead th:nth-child(2) { width: 38%; }
+.blog-article-light .blog-comparison-table thead th:nth-child(3) { width: 40%; }
+
+@media (max-width: 760px) {
+  .blog-article-light .blog-comparison-table-wrap { overflow: visible; }
+  .blog-article-light .blog-comparison-table,
+  .blog-article-light .blog-comparison-table tbody,
+  .blog-article-light .blog-comparison-table tr,
+  .blog-article-light .blog-comparison-table th,
+  .blog-article-light .blog-comparison-table td { display: block; width: 100%; }
+  .blog-article-light .blog-comparison-table { min-width: 0; }
+  .blog-article-light .blog-comparison-table thead { display: none; }
+  .blog-article-light .blog-comparison-table tbody tr { padding: 13px 15px; border-bottom: 1px solid #e8e9ef; }
+  .blog-article-light .blog-comparison-table tbody tr:last-child { border-bottom: 0; }
+  .blog-article-light .blog-comparison-table tbody th[scope="row"] { padding: 2px 0 8px; border: 0; }
+  .blog-article-light .blog-comparison-table tbody td { min-width: 0; padding: 8px 0; border: 0; }
+  .blog-article-light .blog-comparison-table tbody td::before { display: block; margin-bottom: 2px; color: #65616d; content: attr(data-label); font-size: 11px; font-weight: 650; }
+}
