@@ -201,3 +201,6 @@
     @media(max-width:700px){.home-contact-strip-inner{grid-template-columns:1fr;max-width:520px}}  
 
 .work-page #site-nav header .nav-start-project{min-height:42px;padding:0 22px;font-size:11px;line-height:1;letter-spacing:.04em}
+
+/* Keep the shared contact background flush with both viewport edges. */
+.home-contact-strip:not(.blog-contact-strip){max-width:none}

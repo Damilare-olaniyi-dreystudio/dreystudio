@@ -2,6 +2,8 @@
 
 Drey Studio is a website development and digital design studio led by Damilare Olaniyi. It helps businesses turn ideas and business goals into useful digital experiences through website development, UI/UX design, SEO and digital design.
 
+Updated: 2026-12-28
+
 ## Key pages and features
 
 - [Home](https://dreystudio.ng/): Overview of Drey Studio's services, work, process and frequently asked questions.
@@ -17,6 +19,8 @@ Drey Studio is a website development and digital design studio led by Damilare O
 - [IDERA real estate case study](https://dreystudio.ng/work/idera-estate/): A residential real estate website case study focused on property discovery and inspection journeys.
 - [Itan Kitchen restaurant website case study](https://dreystudio.ng/work/itan-kitchen/): A restaurant website case study focused on food presentation, menu discovery and ordering routes.
 - [TrackPoint logistics platform case study](https://dreystudio.ng/work/trackpoint/): A logistics website and shipment management platform case study focused on delivery booking, tracking and operational coordination.
+- [Website Developer in Ibadan](https://dreystudio.ng/website-developer-ibadan): Website design and development for Ibadan businesses, with remote service across Nigeria and internationally.
+- [Top 10 Website Designers in Ibadan](https://dreystudio.ng/blog/top-website-designers-in-ibadan/): Compare website design providers and their services in Ibadan.
 - [Pricing](https://dreystudio.ng/pricing): Pricing information.
 - [Blog](https://dreystudio.ng/blog/): Articles about websites, web design, SEO and related digital topics.
 - [Professional business website guide](https://dreystudio.ng/blog/professional-business-website-nigeria/): Nine practical elements of a credible, mobile-friendly and search-ready business website.
@@ -38,7 +42,8 @@ Drey Studio is a website development and digital design studio led by Damilare O
 ## Social profiles
 
 - [X](https://x.com/olaniyidami162)
-- [LinkedIn](https://www.linkedin.com/in/olaniyidami162/)
-- [Instagram](https://www.instagram.com/olaniyidami162/)
+- [Drey Studio LinkedIn](https://www.linkedin.com/company/drey-studio/)
+- [Founder LinkedIn](https://www.linkedin.com/in/olaniyidami162/)
+- [Instagram](https://www.instagram.com/damilareolaniyi25/)
 - [Behance](https://www.behance.net/damilareolaniyi12)
 - [TikTok](https://www.tiktok.com/@olaniyidami162)

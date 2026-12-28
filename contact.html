@@ -30,7 +30,7 @@
   <meta name="twitter:description" content="Contact Drey Studio in Ibadan for website design, e-commerce, UI/UX or SEO. Tell us about your business project and get a clear next step from our team.">
   <meta name="twitter:image" content="https://dreystudio.ng/assets/images/social/contact-hero-og.png">
   <link rel="stylesheet" href="/output.css">
-  <link rel="stylesheet" href="/assets/css/shared-ending.css?v=10">
+  <link rel="stylesheet" href="/assets/css/shared-ending.css?v=11">
   <link rel="stylesheet" href="/assets/css/contact-page.css?v=3">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -48,7 +48,7 @@
     "email":"hello@dreystudio.ng",
     "telephone":"+2349019735169",
     "url":"https://dreystudio.ng/",
-    "sameAs":["https://x.com/olaniyidami162","https://www.linkedin.com/in/olaniyidami162/","https://www.instagram.com/olaniyidami162/","https://www.behance.net/damilareolaniyi12","https://www.tiktok.com/@olaniyidami162"]
+    "sameAs":["https://www.linkedin.com/company/drey-studio/", "https://www.google.com/maps?cid=16340878144061637827"]
   }
   </script>
   <meta property="og:image:width" content="1200">
@@ -103,7 +103,7 @@
   <div id="site-footer"></div>
   <div class="contact-modal" id="contact-success-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="contact-success-title" aria-describedby="contact-success-message"><div class="contact-modal-box"><span class="contact-success-label">Project enquiry received</span><h2 id="contact-success-title">Thank You!</h2><p id="contact-success-message">We have received your project details. Drey Studio will review them and get back to you as soon as possible.</p><button class="contact-close" type="button" data-modal-close>Close</button></div></div>
   <script defer src="/assets/js/shared-ending.js?v=8"></script>
-  <script defer src="assets/js/shared-nav-footer.js?v=24"></script>
+  <script defer src="assets/js/shared-nav-footer.js?v=25"></script>
   <script>
     (() => {
       const form = document.getElementById('contact-form');
@@ -143,7 +143,7 @@
         if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
         else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
       });
-      form.addEventListener('submit', async (event) => { event.preventDefault(); status.textContent=''; if (!validate()) return; const button=form.querySelector('button[type="submit"]'); button.disabled=true; button.textContent='Sending…'; try { const response=await fetch(form.action,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}}); if (!response.ok) { status.textContent='We could not send your message. Please try again or contact us directly by email or WhatsApp.'; return; } if (typeof window.gtag==='function') { const eventParams={form_name:'contact-form',form_location:'contact_page',page_path:window.location.pathname}; window.gtag('event','form_submit',eventParams); window.gtag('event','lead_form_success',eventParams); } form.reset(); fields.forEach((field)=>setError(field,'')); openModal(); } catch (_) { status.textContent='We could not send your message. Please try again or contact us directly by email or WhatsApp.'; } finally { button.disabled=false; button.textContent='Send enquiry'; } });
+      form.addEventListener('submit', async (event) => { event.preventDefault(); status.textContent=''; if (!validate()) return; const button=form.querySelector('button[type="submit"]'); button.disabled=true; button.textContent='Sending…'; try { const response=await fetch(form.action,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}}); if (!response.ok) { status.textContent='We could not send your message. Please try again or contact us directly by email or WhatsApp.'; return; } if (typeof window.gtag==='function') { const eventParams={form_name:'contact-form',form_location:'contact_page',page_path:window.location.pathname}; window.gtag('event','lead_form_success',eventParams); } form.reset(); fields.forEach((field)=>setError(field,'')); openModal(); } catch (_) { status.textContent='We could not send your message. Please try again or contact us directly by email or WhatsApp.'; } finally { button.disabled=false; button.textContent='Send enquiry'; } });
     })();
   </script>
 </body>

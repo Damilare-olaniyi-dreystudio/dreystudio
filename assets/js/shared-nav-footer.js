@@ -64,7 +64,7 @@ class="absolute left-0 w-64 rounded-lg bg-background dark:bg-background border b
         style="top: 100%; padding-top: 8px;"
         role="menu"
       >
-        <a class="block px-5 py-3 font-label-caps text-label-caps text-on-surface-variant border-b-2 border-transparent hover:bg-surface-container hover:text-primary hover:border-primary transition-colors" href="/service/service.html" role="menuitem">All Services</a>
+        <a class="block px-5 py-3 font-label-caps text-label-caps text-on-surface-variant border-b-2 border-transparent hover:bg-surface-container hover:text-primary hover:border-primary transition-colors" href="/service/service" role="menuitem">All Services</a>
         <a class="block px-5 py-3 font-label-caps text-label-caps text-on-surface-variant border-b-2 border-transparent hover:bg-surface-container hover:text-primary hover:border-primary transition-colors" href="/service/website-development" role="menuitem">Website Development</a>
         <a class="block px-5 py-3 font-label-caps text-label-caps text-on-surface-variant border-b-2 border-transparent hover:bg-surface-container hover:text-primary hover:border-primary transition-colors" href="/service/wordpress-website-development-ibadan" role="menuitem">WordPress Development</a>
         <a class="block px-5 py-3 font-label-caps text-label-caps text-on-surface-variant border-b-2 border-transparent hover:bg-surface-container hover:text-primary hover:border-primary transition-colors" href="/service/website-redesign-ibadan" role="menuitem">Website Redesign</a>
@@ -152,7 +152,7 @@ class="mobile-services-toggle"
         </button></div>
         <div id="mobile-services-menu" class="mobile-services-menu" role="region" aria-label="Our Services" aria-hidden="true" inert>
           <div class="mobile-services-menu-inner"><div class="mobile-services-menu-links">
-            <a class="mobile-service-link" href="/service/service.html">All Services</a>
+            <a class="mobile-service-link" href="/service/service">All Services</a>
             <a class="mobile-service-link" href="/service/website-development">Website Development</a>
             <a class="mobile-service-link" href="/service/wordpress-website-development-ibadan">WordPress Development</a>
             <a class="mobile-service-link" href="/service/website-redesign-ibadan">Website Redesign</a>
@@ -214,7 +214,7 @@ class="mobile-services-toggle"
           <a class="text-on-surface-variant hover:translate-x-1 hover:text-primary transition-all duration-300 flex items-center gap-2 font-body-md" href="https://ng.linkedin.com/company/drey-studio" target="_blank" rel="noopener noreferrer" aria-label="Drey Studio on LinkedIn">
 <img alt="LinkedIn logo" loading="lazy" class="w-4 h-4" src="/assets/icons/linkedinn.svg" /> LinkedIn
           </a>
-          <a class="text-on-surface-variant hover:translate-x-1 hover:text-primary transition-all duration-300 flex items-center gap-2 font-body-md" href="https://www.instagram.com/olaniyidami162/" target="_blank" aria-label="Instagram">
+          <a class="text-on-surface-variant hover:translate-x-1 hover:text-primary transition-all duration-300 flex items-center gap-2 font-body-md" href="https://www.instagram.com/damilareolaniyi25/" target="_blank" aria-label="Instagram">
 <img alt="Instagram logo" loading="lazy" class="w-4 h-4" src="/assets/icons/instagram.svg" /> Instagram
           </a>
           <a class="text-on-surface-variant hover:translate-x-1 hover:text-primary transition-all duration-300 flex items-center gap-2 font-body-md" href="https://www.behance.net/damilareolaniyi12" target="_blank" aria-label="Behance">
@@ -233,6 +233,8 @@ class="mobile-services-toggle"
 		  <li><a class="text-on-surface-variant hover:text-primary transition-colors" href="/about/">About</a></li>
 		  <li><a class="text-on-surface-variant hover:text-primary transition-colors" href="/blog/">Blog</a></li>
 		  <li><a class="text-on-surface-variant hover:text-primary transition-colors" href="/contact">Contact Us</a></li>
+          <li><a class="text-on-surface-variant hover:text-primary transition-colors" href="/website-developer-ibadan">Website Developer in Ibadan</a></li>
+          <li><a class="text-on-surface-variant hover:text-primary transition-colors" href="/blog/top-website-designers-in-ibadan/">Top Website Designers in Ibadan</a></li>
           <li><a class="text-on-surface-variant hover:text-primary transition-colors" href="/book-consultation">Book Consultation</a></li>
         </ul>
       </div>
