@@ -2,12 +2,12 @@
 
 Drey Studio is a website development and digital design studio led by Damilare Olaniyi. It helps businesses turn ideas and business goals into useful digital experiences through website development, UI/UX design, SEO and digital design.
 
-Updated: 2026-12-28
+Updated: 2026-12-29
 
 ## Key pages and features
 
 - [Home](https://dreystudio.ng/): Overview of Drey Studio's services, work, process and frequently asked questions.
-- [About](https://dreystudio.ng/about): Studio background, founder information, services and working approach.
+- [About](https://dreystudio.ng/about/): Studio background, founder information, services and working approach.
 - [Services](https://dreystudio.ng/service/service): Overview of the studio's service offering.
 - [Website Development](https://dreystudio.ng/service/website-development): Business websites, landing pages, e-commerce websites, custom web applications and redesigns.
 - [UI/UX Design](https://dreystudio.ng/service/ui-ux-design): User interface and experience design focused on clarity and usability.
@@ -25,6 +25,11 @@ Updated: 2026-12-28
 - [Blog](https://dreystudio.ng/blog/): Articles about websites, web design, SEO and related digital topics.
 - [Professional business website guide](https://dreystudio.ng/blog/professional-business-website-nigeria/): Nine practical elements of a credible, mobile-friendly and search-ready business website.
 - [Book a consultation](https://dreystudio.ng/book-consultation): Consultation booking page.
+
+- [Google Business Profile and Local SEO Setup in Ibadan](https://dreystudio.ng/service/google-business-profile-local-seo-ibadan): Drey Studio helps Ibadan businesses set up and improve their Google Business Profile and local SEO so nearby customers can find, trust and contact them.
+- [Why Your Ibadan Business Is Not Showing on Google Maps](https://dreystudio.ng/blog/why-ibadan-business-not-showing-google-maps/): Missing from Google Maps in Ibadan? Check verification, categories, service area, duplicates, reviews and website signals.
+- [Website Audit and Conversion Fix in Nigeria](https://dreystudio.ng/service/website-audit-conversion-fix-nigeria): Your website gets visits but few enquiries? Drey Studio audits Nigerian business websites for clarity, trust, speed and enquiry problems.
+- [How to Get Cited by ChatGPT and Google AI as a Local Business in Ibadan](https://dreystudio.ng/blog/get-cited-chatgpt-google-ai-local-business-ibadan/): Learn how Ibadan businesses can make their services, contact details and proof clearer for customers and AI search tools.
 
 ## Documentation and discovery
 

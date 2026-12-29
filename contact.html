@@ -81,7 +81,7 @@
         </div></div>
         <div class="contact-form-wrap">
           <h2>Tell us about your project</h2><p class="contact-form-help">Share the essentials so we can understand what you need. Required fields are marked with <span aria-hidden="true">*</span>.</p>
-          <form id="contact-form" class="contact-form" action="https://formspree.io/f/xqeowvyn" method="POST" name="contact" novalidate>
+          <form data-enquiry-managed="true" id="contact-form" class="contact-form" action="https://formspree.io/f/xqeowvyn" method="POST" name="contact" novalidate>
             <input type="hidden" name="form-name" value="contact">
             <div class="contact-field"><label for="name">Name <span class="contact-required" aria-hidden="true">*</span></label><input id="name" name="full_name" type="text" autocomplete="name" required aria-describedby="name-error"><div class="contact-error" id="name-error" aria-live="polite"></div></div>
             <div class="contact-field"><label for="email">Email <span class="contact-required" aria-hidden="true">*</span></label><input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error"><div class="contact-error" id="email-error" aria-live="polite"></div></div>
@@ -103,7 +103,7 @@
   <div id="site-footer"></div>
   <div class="contact-modal" id="contact-success-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="contact-success-title" aria-describedby="contact-success-message"><div class="contact-modal-box"><span class="contact-success-label">Project enquiry received</span><h2 id="contact-success-title">Thank You!</h2><p id="contact-success-message">We have received your project details. Drey Studio will review them and get back to you as soon as possible.</p><button class="contact-close" type="button" data-modal-close>Close</button></div></div>
   <script defer src="/assets/js/shared-ending.js?v=8"></script>
-  <script defer src="assets/js/shared-nav-footer.js?v=25"></script>
+  <script defer src="assets/js/shared-nav-footer.js?v=26"></script>
   <script>
     (() => {
       const form = document.getElementById('contact-form');
@@ -143,7 +143,7 @@
         if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
         else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
       });
-      form.addEventListener('submit', async (event) => { event.preventDefault(); status.textContent=''; if (!validate()) return; const button=form.querySelector('button[type="submit"]'); button.disabled=true; button.textContent='Sending…'; try { const response=await fetch(form.action,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}}); if (!response.ok) { status.textContent='We could not send your message. Please try again or contact us directly by email or WhatsApp.'; return; } if (typeof window.gtag==='function') { const eventParams={form_name:'contact-form',form_location:'contact_page',page_path:window.location.pathname}; window.gtag('event','lead_form_success',eventParams); } form.reset(); fields.forEach((field)=>setError(field,'')); openModal(); } catch (_) { status.textContent='We could not send your message. Please try again or contact us directly by email or WhatsApp.'; } finally { button.disabled=false; button.textContent='Send enquiry'; } });
+      form.addEventListener('submit', async (event) => { event.preventDefault(); status.textContent=''; if (!validate()) return; const button=form.querySelector('button[type="submit"]'); button.disabled=true; button.textContent='Sending…'; try { const response=await fetch(form.action,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}}); if (!response.ok) { status.textContent='We could not send your message. Please try again or contact us directly by email or WhatsApp.'; return; } if (typeof window.gtag==='function') { const eventParams={form_name:'contact-form',form_location:'contact_page',page_path:window.location.pathname}; window.gtag('event','lead_form_success',eventParams); window.gtag('event','generate_lead',eventParams); } form.reset(); fields.forEach((field)=>setError(field,'')); openModal(); } catch (_) { status.textContent='We could not send your message. Please try again or contact us directly by email or WhatsApp.'; } finally { button.disabled=false; button.textContent='Send enquiry'; } });
     })();
   </script>
 </body>

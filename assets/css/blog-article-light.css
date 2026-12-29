@@ -752,6 +752,23 @@ body.blog-article-light .blog-article-toc a { color: #7041c5; text-decoration: u
 @media (max-width: 600px) { body.blog-article-light .blog-article-toc { padding: 18px; } body.blog-article-light .blog-article-toc ol { grid-template-columns: 1fr; gap: 8px; } }
 body.blog-article-light.blog-ibadan-inquiries .blog-breadcrumb { gap: 7px; font-size: 11.5px; }
 body.blog-article-light.blog-ibadan-inquiries .blog-contact-strip .home-contact-strip-inner { grid-template-columns: repeat(4, minmax(0, 1fr)); max-width: 1180px; }
+body.blog-article-light.blog-local-business .blog-contact-strip .home-contact-strip-inner { grid-template-columns: repeat(4, minmax(0, 1fr)); max-width: 1180px; }
+.blog-local-business .blog-recommended-content > p { margin-bottom: 14px; }
+.blog-local-business .blog-recommended-link { margin-top: auto; padding-top: 10px; }
+.blog-local-business .home-contact-icon:has(img[src$="whatsapp.svg"])::before {
+  width: 20px;
+  height: 20px;
+  background: #7041c5;
+  mask: url("/assets/icons/whatsapp.svg") center / contain no-repeat;
+  content: "";
+}
+.blog-local-business .home-contact-icon img[src$="whatsapp.svg"] { display: none; }
+@media (min-width: 701px) and (max-width: 1050px) {
+  body.blog-article-light.blog-local-business .blog-contact-strip .home-contact-strip-inner { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 700px) {
+  body.blog-article-light.blog-local-business .blog-contact-strip .home-contact-strip-inner { grid-template-columns: 1fr; }
+}
 @media (min-width: 701px) and (max-width: 1050px) {
   body.blog-article-light.blog-ibadan-inquiries .blog-contact-strip .home-contact-strip-inner { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }

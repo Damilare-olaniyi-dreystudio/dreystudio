@@ -783,15 +783,59 @@ function initFaqAccordion() {
       document.head.appendChild(analyticsScript);
     }
 
-    const trackedForms = new WeakSet();
-    document.querySelectorAll('form').forEach((form) => {
-      let started = false;
-      form.addEventListener('focusin', () => {
-        if (started) return;
-        started = true;
-        ga4Event('form_start', { form_name: form.id || form.getAttribute('name') || 'form', page_path: window.location.pathname });
-      }, { passive: true });
-      trackedForms.add(form);
+    const enquirySelector = 'form[data-enquiry-managed], form.blog-project-form, form#home-project-form';
+    const startedForms = new WeakSet();
+    const pendingForms = new WeakSet();
+    document.addEventListener('focusin', (event) => {
+      const form = event.target.closest?.(enquirySelector);
+      if (!form || startedForms.has(form)) return;
+      startedForms.add(form);
+      ga4Event('enquiry_start', {
+        form_name: form.id || form.getAttribute('name') || 'project-enquiry',
+        page_path: window.location.pathname
+      });
+    });
+
+    // Shared project forms and blog forms use this handler. Pages with their
+    // own confirmation UI retain their existing submission handler.
+    document.addEventListener('submit', async (event) => {
+      const form = event.target;
+      if (!form.matches?.(enquirySelector) || form.dataset.enquiryManaged) return;
+      event.preventDefault();
+      if (pendingForms.has(form) || !form.reportValidity()) return;
+      pendingForms.add(form);
+      const button = form.querySelector('button[type="submit"]');
+      const label = button?.textContent;
+      let status = form.querySelector('[data-enquiry-status]');
+      if (!status) {
+        status = document.createElement('p');
+        status.dataset.enquiryStatus = '';
+        status.setAttribute('role', 'status');
+        status.setAttribute('aria-live', 'polite');
+        form.appendChild(status);
+      }
+      if (button) { button.disabled = true; button.textContent = 'Sending…'; }
+      status.textContent = 'Sending your enquiry…';
+      try {
+        const response = await fetch(form.action, {
+          method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' }
+        });
+        if (!response.ok) throw new Error('Enquiry could not be sent');
+        const params = {
+          form_name: form.id || form.getAttribute('name') || 'project-enquiry',
+          page_path: window.location.pathname
+        };
+        ga4Event('lead_form_success', params);
+        ga4Event('generate_lead', params);
+        form.reset();
+        startedForms.delete(form);
+        status.textContent = 'Thank you. Your enquiry has been sent.';
+      } catch (_) {
+        status.textContent = 'We could not send your enquiry. Please try again or email hello@dreystudio.ng.';
+      } finally {
+        pendingForms.delete(form);
+        if (button) { button.disabled = false; button.textContent = label; }
+      }
     });
 
     document.addEventListener('click', (event) => {

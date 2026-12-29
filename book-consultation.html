@@ -696,7 +696,7 @@
         </div>
 
         <div class="consultation-form-card">
-          <form id="consultation-form" method="POST" action="https://formspree.io/f/xpqeoeep" novalidate>
+          <form data-enquiry-managed="true" id="consultation-form" method="POST" action="https://formspree.io/f/xpqeoeep" novalidate>
             <div class="consultation-fields">
               <div class="consultation-field">
                 <label class="consultation-label" for="full-name">Full Name <span>(required)</span></label>
@@ -844,7 +844,7 @@
 </main>
 
   <div id="site-footer"></div>
-  <script defer src="assets/js/shared-nav-footer.js?v=25"></script>
+  <script defer src="assets/js/shared-nav-footer.js?v=26"></script>
   <script>
     (() => {
       const form = document.getElementById('consultation-form');
@@ -927,6 +927,7 @@
               page_path: window.location.pathname
             };
             window.gtag('event', 'lead_form_success', formEventParams);
+            window.gtag('event', 'generate_lead', formEventParams);
             window.gtag('event', 'consultation_submit', formEventParams);
           }
 

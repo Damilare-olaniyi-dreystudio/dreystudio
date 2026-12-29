@@ -219,7 +219,8 @@
       <article class="home-process-item"><span class="home-process-marker" aria-hidden="true"><svg viewBox="0 0 24 24" role="img"><circle cx="12" cy="12" r="8"></circle><path d="M12 7.5a4.5 4.5 0 1 0 4.5 4.5H12zM16.5 8A4.5 4.5 0 0 1 19 10.5"></path></svg></span><div class="home-process-content"><div class="home-process-meta"><span>Step 09</span><h3>Local Visibility &amp; Ongoing Support</h3></div><div class="home-process-body"><p>After launch, we can help improve local visibility, update important pages and keep the website useful as your business changes. Support can include content updates, technical improvements and practical SEO work when your project needs continued attention.</p><div class="home-process-gallery"><img src="/assets/images/optimized-webp/process/local-visibility-map-1200.webp" alt="A person using a map app on a smartphone to find a local place" width="1200" height="800" loading="lazy" decoding="async" srcset="/assets/images/optimized-webp/process/local-visibility-map-480.webp 480w, /assets/images/optimized-webp/process/local-visibility-map-768.webp 768w, /assets/images/optimized-webp/process/local-visibility-map-1200.webp 1200w" sizes="(max-width: 700px) 92vw, (max-width: 1200px) 50vw, 1200px"><img src="/assets/images/optimized-webp/process/ongoing-support-small-business-1200.webp" alt="Small business owner managing online orders from a laptop" width="1200" height="801" loading="lazy" decoding="async" srcset="/assets/images/optimized-webp/process/ongoing-support-small-business-480.webp 480w, /assets/images/optimized-webp/process/ongoing-support-small-business-768.webp 768w, /assets/images/optimized-webp/process/ongoing-support-small-business-1200.webp 1200w" sizes="(max-width: 700px) 92vw, (max-width: 1200px) 50vw, 1200px"></div></div></div></article>
     </div><div class="home-actions"><a class="home-button home-button--secondary" href="/contact">Talk to Drey Studio</a></div></section>
   <section data-ibadan-resources aria-label="Ibadan website resources" style="max-width:900px;margin:24px auto;padding:16px 20px;line-height:1.7;text-align:center;color:inherit"><p>Based in Ibadan? Explore our <a style="text-decoration:underline" href="/website-developer-ibadan">website development services in Ibadan</a> or read our <a style="text-decoration:underline" href="/blog/top-website-designers-in-ibadan/">guide to website designers in Ibadan</a>.</p></section>
-    <div id="site-ending-before-blog"></div>
+    <p class="local-service-link" style="margin:20px auto;max-width:900px;padding:0 20px;line-height:1.65">Explore our <a href="/website-developer-lagos">website development services for Lagos businesses</a>.</p>
+<div id="site-ending-before-blog"></div>
 
 <section class="home-section home-blog" aria-labelledby="home-blog-heading">
       <div class="home-blog-wrap">
@@ -326,12 +327,13 @@
     }());
   </script>
   <script defer src="assets/js/shared-ending.js?v=8"></script>
-    <script defer src="assets/js/shared-nav-footer.js?v=25"></script>
+    <script defer src="assets/js/shared-nav-footer.js?v=26"></script>
 
   <script>
-    (() => {
+    document.addEventListener('DOMContentLoaded', () => {
       const form = document.getElementById('home-project-form');
       if (!form) return;
+      form.dataset.enquiryManaged = 'true';
       const status = form.querySelector('[data-home-project-status]');
       const button = form.querySelector('button[type="submit"]');
       form.addEventListener('submit', async (event) => {
@@ -352,6 +354,7 @@
           if (typeof window.gtag === 'function') {
             const eventParams = { form_name: 'home-project-form', form_location: 'homepage_project_section', page_path: window.location.pathname };
             window.gtag('event', 'lead_form_success', eventParams);
+            window.gtag('event', 'generate_lead', eventParams);
           }
         } catch (_) {
           status.dataset.state = 'error';
@@ -362,7 +365,7 @@
           button.textContent = 'Send My Project Details';
         }
       });
-    })();
+    });
   </script>
   <script defer src="https://unpkg.com/lucide@1.92.0/dist/umd/lucide.js"></script>
   <script defer src="/assets/js/card-icons.js?v=1"></script>

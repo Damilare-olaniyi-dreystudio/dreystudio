@@ -22,6 +22,8 @@
     ],
     "cleanUrls": true,
     "redirects": [
+      {"source": "/service/website-audit-conversion-fix-nigeria.html", "destination": "/service/website-audit-conversion-fix-nigeria", "type": 301},
+      {"source": "/service/google-business-profile-local-seo-ibadan.html", "destination": "/service/google-business-profile-local-seo-ibadan", "type": 301},
       {"source": "/assets/images/blog/work-with-nigerian-web-studio-from-abroad.png", "destination": "/assets/images/blog/work-with-nigerian-web-studio-from-abroad.webp", "type": 301},
       {"source": "/work/", "destination": "/work", "type": 301},
       {"source": "/service", "destination": "/service/service", "type": 301},
@@ -72,6 +74,8 @@
       {"source": "/work/cedar-grove-academy.html", "destination": "/work/cedar-grove-academy/", "type": 301}
     ],
     "rewrites": [
+      {"source": "/service/website-audit-conversion-fix-nigeria", "destination": "/service/website-audit-conversion-fix-nigeria.html"},
+      {"source": "/service/google-business-profile-local-seo-ibadan", "destination": "/service/google-business-profile-local-seo-ibadan.html"},
       {"source": "/blog", "destination": "/blog/index.html"},
       {"source": "/blog/", "destination": "/blog/index.html"},
       {"source": "/work/Nexus-Construction/", "destination": "/work/Nexus-Construction.html"},

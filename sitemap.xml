@@ -366,4 +366,22 @@
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
+  <url>
+    <loc>https://dreystudio.ng/service/google-business-profile-local-seo-ibadan</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://dreystudio.ng/blog/why-ibadan-business-not-showing-google-maps/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <image:image><image:loc>https://dreystudio.ng/assets/images/optimized-webp/blog/blog-cover-why-ibadan-business-not-showing-google-maps.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dreystudio.ng/service/website-audit-conversion-fix-nigeria</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://dreystudio.ng/blog/get-cited-chatgpt-google-ai-local-business-ibadan/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <image:image><image:loc>https://dreystudio.ng/assets/images/optimized-webp/blog/blog-cover-get-cited-chatgpt-google-ai-local-business-ibadan.webp</image:loc></image:image>
+  </url>
 </urlset>
