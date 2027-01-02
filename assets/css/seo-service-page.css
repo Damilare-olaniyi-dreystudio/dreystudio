@@ -1,0 +1,66 @@
+.seo-service-page .seo-breadcrumb {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0 0 28px;
+  color: #625b69;
+  font: 600 12px/1.4 Inter, sans-serif;
+}
+.seo-service-page .seo-breadcrumb a { color: #7041c5; text-decoration: underline; text-underline-offset: 3px; }
+.seo-service-page .seo-section-heading { max-width: 790px; margin: 0 auto 34px; text-align: center; }
+.seo-service-page .seo-section-heading h2 { max-width: 790px; margin: 0 auto; }
+.seo-service-page .seo-section-heading p { max-width: 680px; margin: 14px auto 0; color: #514a57 !important; }
+.seo-service-page .seo-proof-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px 30px; margin: 24px auto 0; }
+.seo-service-page .seo-proof-links a, .seo-service-page .seo-service-card a, .seo-service-page .seo-deliverables-copy a, .seo-service-page .seo-faq-item a { color: #7041c5; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.seo-service-page .seo-card-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.seo-service-page .seo-service-card { min-width: 0; padding: 25px; border: 1px solid #e4dfeb; border-radius: 18px; background: #fff; box-shadow: 0 10px 28px rgba(32, 22, 48, .04); }
+.seo-service-page .seo-icon-tile { display: grid; width: 54px; height: 54px; place-items: center; margin-bottom: 18px; border-radius: 14px; background: #8958e8; color: #fff; }
+.seo-service-page .seo-icon-tile svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round; }
+.seo-service-page .seo-service-card h3, .seo-service-page .seo-pillars h3, .seo-service-page .seo-process-list h3 { margin: 0 0 9px; font-size: 19px; line-height: 1.25; }
+.seo-service-page .seo-service-card p, .seo-service-page .seo-pillars p, .seo-service-page .seo-process-list p { margin: 0; color: #514a57 !important; font-size: 14px; line-height: 1.7; }
+.seo-service-page .seo-pillars { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+.seo-service-page .seo-pillars article { min-width: 0; padding: 24px 22px 0; border-top: 2px solid #8958e8; }
+.seo-service-page .seo-pillars article > span, .seo-service-page .seo-process-list li > span { display: inline-block; margin-bottom: 18px; color: #7041c5; font: 800 12px/1 Inter, sans-serif; letter-spacing: .08em; }
+.seo-service-page .seo-deliverables-copy { padding: 26px 28px; border: 1px solid #e4dfeb; border-radius: 18px; background: #fff; }
+.seo-service-page .seo-deliverables-copy ul { display: grid; gap: 11px; margin: 20px 0; padding: 0; list-style: none; }
+.seo-service-page .seo-deliverables-copy li { position: relative; padding-left: 27px; color: #514a57; }
+.seo-service-page .seo-deliverables-copy li::before { position: absolute; left: 0; top: 1px; color: #7041c5; font-weight: 800; content: "✓"; }
+.seo-service-page .seo-process-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 0; padding: 0; list-style: none; }
+.seo-service-page .seo-process-list li { min-width: 0; padding: 22px; border: 1px solid #e4dfeb; border-radius: 16px; background: #fff; }
+.seo-service-page .seo-process-list li > span { margin-bottom: 20px; }
+.seo-service-page .seo-measure-panel { display: flex; align-items: center; justify-content: space-between; gap: 28px; padding: clamp(26px, 4vw, 44px); border: 1px solid #e3d7f5; border-radius: 22px; background: #f3effb; }
+.seo-service-page .seo-measure-panel h2 { margin: 0 0 12px; }
+.seo-service-page .seo-measure-panel p { max-width: 700px; margin: 0; color: #514a57 !important; }
+.seo-service-page .seo-related-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; max-width: 900px; margin: 0 auto; }
+.seo-service-page .seo-related-grid a { display: flex; min-width: 0; flex-direction: column; gap: 7px; padding: 20px 22px; border: 1px solid #e4dfeb; border-radius: 15px; background: #fff; color: #18151d; text-decoration: none; transition: border-color .18s ease, transform .18s ease; }
+.seo-service-page .seo-related-grid a:hover { border-color: #8958e8; transform: translateY(-2px); }
+.seo-service-page .seo-related-grid strong { font-size: 16px; line-height: 1.35; }
+.seo-service-page .seo-related-grid span { color: #514a57; font-size: 13px; line-height: 1.55; }
+.seo-service-page .seo-faq-item { overflow: hidden; border: 1px solid #e4dfeb; border-radius: 15px; background: #fff; }
+.seo-service-page .seo-faq-item h3 { margin: 0; }
+.seo-service-page .seo-faq-item button { display: flex; width: 100%; min-height: 64px; align-items: center; justify-content: space-between; gap: 20px; padding: 18px 21px; border: 0; background: #fff; color: #18151d; cursor: pointer; text-align: left; font: 750 16px/1.4 Inter, sans-serif; }
+.seo-service-page .seo-faq-item button:hover { background: #fbf9fe; }
+.seo-service-page .seo-faq-item button svg { width: 19px; height: 19px; flex: 0 0 19px; margin: 0; color: #7041c5; }
+.seo-service-page .seo-faq-item > div { padding: 0 21px 20px; }
+.seo-service-page .seo-faq-item > div p { margin: 0; color: #514a57 !important; font-size: 14px; line-height: 1.7; }
+
+@media (max-width: 900px) {
+  .seo-service-page .seo-card-grid, .seo-service-page .seo-process-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .seo-service-page .seo-card-grid, .seo-service-page .seo-pillars, .seo-service-page .seo-process-list, .seo-service-page .seo-related-grid { grid-template-columns: 1fr; }
+  .seo-service-page .seo-service-card, .seo-service-page .seo-process-list li { padding: 21px; }
+  .seo-service-page .seo-pillars { gap: 26px; }
+  .seo-service-page .seo-measure-panel { align-items: flex-start; flex-direction: column; }
+  .seo-service-page .seo-measure-panel .seo-measure-link { width: 100%; }
+  .seo-service-page .seo-faq-item button { min-height: 60px; padding: 16px; font-size: 15px; }
+  .seo-service-page .seo-faq-item > div { padding: 0 16px 17px; }
+  .seo-service-page .seo-proof-links { align-items: flex-start; flex-direction: column; gap: 13px; }
+}
+.seo-service-page .seo-measure-link { display: inline-flex; min-height: 48px; flex: 0 0 auto; align-items: center; justify-content: center; padding: 0 23px; border: 1px solid #c9b8e7; border-radius: 999px; background: #fff; color: #18151d; box-shadow: none; font: 700 12px/1 Inter, sans-serif; text-decoration: none; white-space: nowrap; outline: none; }
+.seo-service-page .seo-measure-link:hover { border-color: #8958e8; background: #fff; color: #7041c5; }
+.seo-service-page .seo-measure-link:focus-visible { outline: 3px solid #b99aff; outline-offset: 4px; }
+.seo-service-page .seo-faq-item button svg[data-faq-icon] { box-sizing: content-box; width: 18px; height: 18px; flex: 0 0 18px; padding: 5px; border-radius: 50%; background: #f0e9fc; color: #7041c5; stroke-width: 2.1; }
+.seo-service-page .seo-faq-item button svg[hidden] { display: none !important; }

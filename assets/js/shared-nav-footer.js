@@ -479,9 +479,10 @@ class="mobile-services-toggle"
   }
 
 function initFaqAccordion() {
-    const faqRoot = document.querySelector('[data-faq="accordion"]');
-    if (!faqRoot) return;
+    const faqRoots = document.querySelectorAll('[data-faq="accordion"]');
+    if (!faqRoots.length) return;
 
+    faqRoots.forEach(faqRoot => {
     const buttons = faqRoot.querySelectorAll('button[type="button"]');
 
     // Helper: ensure both plus and minus SVGs exist inside a button
@@ -570,6 +571,7 @@ function initFaqAccordion() {
           closePanel(btn);
         }
       });
+    });
     });
   }
 
