@@ -755,6 +755,56 @@ body.blog-article-light.blog-ibadan-inquiries .blog-contact-strip .home-contact-
 body.blog-article-light.blog-local-business .blog-contact-strip .home-contact-strip-inner { grid-template-columns: repeat(4, minmax(0, 1fr)); max-width: 1180px; }
 .blog-local-business .blog-recommended-content > p { margin-bottom: 14px; }
 .blog-local-business .blog-recommended-link { margin-top: auto; padding-top: 10px; }
+body.blog-article-light.blog-website-timeline-nigeria .blog-timeline-stages {
+  display: grid;
+  gap: 16px;
+  margin: 20px 0 34px;
+}
+body.blog-article-light.blog-website-timeline-nigeria .blog-timeline-stage {
+  padding: 22px 24px;
+  border: 1px solid #e4dced;
+  border-radius: 16px;
+  background: #fff;
+}
+body.blog-article-light.blog-website-timeline-nigeria .blog-timeline-stage h3 {
+  margin: 0 0 12px;
+  color: #201a29;
+  font-size: 1.15rem;
+  line-height: 1.4;
+}
+body.blog-article-light.blog-website-timeline-nigeria .blog-timeline-stage p {
+  margin: 9px 0 0;
+}
+body.blog-article-light.blog-website-timeline-nigeria .blog-timeline-stage p:first-of-type {
+  margin-top: 0;
+}
+body.blog-article-light.blog-website-timeline-nigeria .blog-timeline-sample {
+  display: grid;
+  gap: 10px;
+  margin: 0 0 22px;
+  padding: 0;
+  list-style: none;
+}
+body.blog-article-light.blog-website-timeline-nigeria .blog-timeline-sample li {
+  position: relative;
+  padding: 13px 16px 13px 38px;
+  border: 1px solid #e4dced;
+  border-radius: 12px;
+  background: #fff;
+}
+body.blog-article-light.blog-website-timeline-nigeria .blog-timeline-sample li::before {
+  position: absolute;
+  top: 1.3em;
+  left: 17px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #7041c5;
+  content: "";
+}
+@media (max-width: 600px) {
+  body.blog-article-light.blog-website-timeline-nigeria .blog-timeline-stage { padding: 18px; }
+}
 .blog-local-business .home-contact-icon:has(img[src$="whatsapp.svg"])::before {
   width: 20px;
   height: 20px;
